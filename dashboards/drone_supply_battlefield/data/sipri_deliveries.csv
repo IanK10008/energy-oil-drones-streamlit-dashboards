@@ -1,0 +1,388 @@
+deal_row_id,supplier,recipient,weapon_designation,weapon_description,drone_type,order_year,delivery_year,period_block,units_allocated,tiv_allocated,delivery_uncertain,sipri_comment
+SIPRI-000077,Israel,African Union**,Aerostar,reconnaissance drone,Reconnaissance,2017,2018,2015-2019,3.0,0.3,True,For use by AU peacekeeping forces in Somalia; financed by USA
+SIPRI-000090,Turkiye,Albania,Bayraktar TB-2,armed drone,Armed,2022,2024,2020-2025,6.0,14.4,False,
+SIPRI-000093,Turkiye,Albania,Yiha-3,loitering munition,Loitering munition,2024,2025,2020-2025,50.0,2.0,True,
+SIPRI-000106,China,Algeria,WJ-700,armed drone,Armed,2022,2024,2020-2025,4.0,30.0,True,Possibly $145 m deal
+SIPRI-000129,China,Algeria,Wing Loong-2,armed drone,Armed,2021,2023,2020-2025,2.0,8.0,True,
+SIPRI-000131,China,Algeria,CH-4B,armed drone,Armed,2017,2018,2015-2019,3.0,12.0,True,
+SIPRI-000174,China,Algeria,CH-3,armed drone,Armed,2017,2018,2015-2019,5.0,12.0,True,
+SIPRI-000204,United Arab Emirates,Algeria,Yabhon United-40,armed drone,Armed,2013,2018,2015-2019,2.5,25.0,True,Possibly assembled/produced under licence in Algeria as Algeria-54 or El Djazair-54
+SIPRI-000204,United Arab Emirates,Algeria,Yabhon United-40,armed drone,Armed,2013,2019,2015-2019,2.5,25.0,True,Possibly assembled/produced under licence in Algeria as Algeria-54 or El Djazair-54
+SIPRI-000205,United Arab Emirates,Algeria,Yabhon Flash-20,reconnaissance drone,Reconnaissance,2013,2018,2015-2019,2.5,8.125,True,Possibly assembled/produced under licence in Algeria as Algeria-55 or El Djazair-55
+SIPRI-000205,United Arab Emirates,Algeria,Yabhon Flash-20,reconnaissance drone,Reconnaissance,2013,2019,2015-2019,2.5,8.125,True,Possibly assembled/produced under licence in Algeria as Algeria-55 or El Djazair-55
+SIPRI-000507,United States,Australia,MQ-4C Triton,reconnaissance drone,Reconnaissance,2020,2024,2020-2025,1.5,52.5,False,Part of AUD3-4 b 'Project JP-2062' or 'Air-7000 Phase-1B'; MQ-4CN version; delivery planned 2024-2028
+SIPRI-000507,United States,Australia,MQ-4C Triton,reconnaissance drone,Reconnaissance,2020,2025,2020-2025,1.5,52.5,False,Part of AUD3-4 b 'Project JP-2062' or 'Air-7000 Phase-1B'; MQ-4CN version; delivery planned 2024-2028
+SIPRI-000618,United States,Australia,RQ-7 Shadow-200,reconnaissance drone,Reconnaissance,2010,2011,2010-2014,5.0,0.5,True,AUD175 m ($157 m) deal (incl 4 control systems); for use in Afghanistan
+SIPRI-000618,United States,Australia,RQ-7 Shadow-200,reconnaissance drone,Reconnaissance,2010,2012,2010-2014,5.0,0.5,True,AUD175 m ($157 m) deal (incl 4 control systems); for use in Afghanistan
+SIPRI-000638,Austria,Australia,Camcopter S-100,reconnaissance drone,Reconnaissance,2016,2017,2015-2019,3.0,0.6,True,AUD16 m ($12 m) 'Navy Minor Project 1942' 3-year lease (extended 2021 for 3 more years)
+SIPRI-000638,Austria,Australia,Camcopter S-100,reconnaissance drone,Reconnaissance,2016,2018,2015-2019,3.0,0.6,True,AUD16 m ($12 m) 'Navy Minor Project 1942' 3-year lease (extended 2021 for 3 more years)
+SIPRI-000723,Turkiye,Azerbaijan,Bayraktar TB-2,armed drone,Armed,2020,2020,2020-2025,12.0,28.8,True,
+SIPRI-000728,Israel,Azerbaijan,Aerostar,reconnaissance drone,Reconnaissance,2010,2011,2010-2014,5.0,0.5,True,Incl production of components in Azerbaijan
+SIPRI-000728,Israel,Azerbaijan,Aerostar,reconnaissance drone,Reconnaissance,2010,2012,2010-2014,5.0,0.5,True,Incl production of components in Azerbaijan
+SIPRI-000735,Israel,Azerbaijan,Hermes-450,reconnaissance drone,Reconnaissance,2008,2011,2010-2014,3.333333333333333,6.666666666666666,True,
+SIPRI-000735,Israel,Azerbaijan,Hermes-450,reconnaissance drone,Reconnaissance,2008,2012,2010-2014,3.333333333333333,6.666666666666666,True,
+SIPRI-000735,Israel,Azerbaijan,Hermes-450,reconnaissance drone,Reconnaissance,2008,2013,2010-2014,3.333333333333333,6.666666666666666,True,
+SIPRI-000746,Israel,Azerbaijan,Searcher,reconnaissance drone,Reconnaissance,2011,2013,2010-2014,5.0,1.5,True,Part of $1.6 b deal
+SIPRI-000747,Israel,Azerbaijan,Heron,reconnaissance drone,Reconnaissance,2011,2013,2010-2014,5.0,15.0,True,Part of $1.6 b deal
+SIPRI-000756,Israel,Azerbaijan,Orbiter-1K,loitering munition,Loitering munition,2016,2016,2015-2019,20.0,3.0,True,Incl assembly/production in Azerbaijan as Zerba
+SIPRI-000756,Israel,Azerbaijan,Orbiter-1K,loitering munition,Loitering munition,2016,2017,2015-2019,20.0,3.0,True,Incl assembly/production in Azerbaijan as Zerba
+SIPRI-000756,Israel,Azerbaijan,Orbiter-1K,loitering munition,Loitering munition,2016,2018,2015-2019,20.0,3.0,True,Incl assembly/production in Azerbaijan as Zerba
+SIPRI-000756,Israel,Azerbaijan,Orbiter-1K,loitering munition,Loitering munition,2016,2019,2015-2019,20.0,3.0,True,Incl assembly/production in Azerbaijan as Zerba
+SIPRI-000756,Israel,Azerbaijan,Orbiter-1K,loitering munition,Loitering munition,2016,2020,2020-2025,20.0,3.0,True,Incl assembly/production in Azerbaijan as Zerba
+SIPRI-000757,Israel,Azerbaijan,SkyStriker,loitering munition,Loitering munition,2016,2018,2015-2019,83.33333333333333,12.5,True,
+SIPRI-000757,Israel,Azerbaijan,SkyStriker,loitering munition,Loitering munition,2016,2019,2015-2019,83.33333333333333,12.5,True,
+SIPRI-000757,Israel,Azerbaijan,SkyStriker,loitering munition,Loitering munition,2016,2020,2020-2025,83.33333333333333,12.5,True,
+SIPRI-000761,Israel,Azerbaijan,Harop,loitering munition,Loitering munition,2014,2015,2015-2019,25.0,15.0,True,
+SIPRI-000761,Israel,Azerbaijan,Harop,loitering munition,Loitering munition,2014,2016,2015-2019,25.0,15.0,True,
+SIPRI-000761,Israel,Azerbaijan,Harop,loitering munition,Loitering munition,2014,2017,2015-2019,25.0,15.0,True,
+SIPRI-000761,Israel,Azerbaijan,Harop,loitering munition,Loitering munition,2014,2018,2015-2019,25.0,15.0,True,
+SIPRI-000798,Turkiye,Azerbaijan,Akinci,armed drone,Armed,2022,2024,2020-2025,2.0,9.0,False,Incl 2 Akinic-A and 2 Akinic-B versions
+SIPRI-000798,Turkiye,Azerbaijan,Akinci,armed drone,Armed,2022,2025,2020-2025,2.0,9.0,False,Incl 2 Akinic-A and 2 Akinic-B versions
+SIPRI-000817,Israel,Azerbaijan,Hero-120,loitering munition,Loitering munition,2024,2025,2020-2025,25.0,1.0,True,
+SIPRI-000826,Turkiye,Azerbaijan,Yiha-3,loitering munition,Loitering munition,2024,2024,2020-2025,25.0,1.0,True,
+SIPRI-000831,Israel,Azerbaijan,Hermes-900,reconnaissance drone,Reconnaissance,2017,2017,2015-2019,1.0,3.0,True,
+SIPRI-000831,Israel,Azerbaijan,Hermes-900,reconnaissance drone,Reconnaissance,2017,2018,2015-2019,1.0,3.0,True,
+SIPRI-000840,Israel,Azerbaijan,SkyStriker,loitering munition,Loitering munition,2024,2025,2020-2025,100.0,15.0,True,SkyStriker Block-4 version
+SIPRI-000942,Turkiye,Bangladesh,Bayraktar TB-2,armed drone,Armed,2022,2023,2020-2025,6.0,14.4,False,
+SIPRI-001022,Italy,Bangladesh,Falco,reconnaissance drone,Reconnaissance,2020,2022,2020-2025,3.0,0.6,True,
+SIPRI-001100,Iran,Belarus,Shahed-136,one-way attack drone,One-way attack,2024,2024,2020-2025,20.0,0.8,True,Belarusian designation Kochevnik (Nomad); possibly assembled in Belarus
+SIPRI-001136,Sweden,Belgium,Skeldar,reconnaissance drone,Reconnaissance,2020,2025,2020-2025,2.0,0.4,False,For use on MCM ships; ordered via French company
+SIPRI-001180,United States,Belgium,MQ-9 Reaper,reconnaissance drone,Reconnaissance,2020,2025,2020-2025,1.0,6.5,True,$189 m deal; MQ-9B SkyGuardian version; delivery planned by 2026
+SIPRI-001291,Israel,Brazil,Hermes-900,reconnaissance drone,Reconnaissance,2014,2014,2010-2014,1.0,3.0,False,
+SIPRI-001308,Israel,Brazil,Hermes-450,reconnaissance drone,Reconnaissance,2012,2013,2010-2014,2.0,4.0,False,BRL48 m ($25 m) deal; Brazilian designation RQ-450; assembled in Brazil
+SIPRI-001309,Israel,Brazil,Hermes-450,reconnaissance drone,Reconnaissance,2010,2011,2010-2014,2.0,4.0,True,Brazilian designation RQ-450
+SIPRI-001384,Israel,Brazil,Hermes-900,reconnaissance drone,Reconnaissance,2021,2024,2020-2025,2.0,6.0,True,Brazilian designation RQ-900
+SIPRI-001529,Turkiye,Burkina Faso,Bayraktar TB-2,armed drone,Armed,2022,2022,2020-2025,4.0,9.6,True,
+SIPRI-001529,Turkiye,Burkina Faso,Bayraktar TB-2,armed drone,Armed,2022,2023,2020-2025,4.0,9.6,True,
+SIPRI-001542,Turkiye,Burkina Faso,Akinci,armed drone,Armed,2023,2024,2020-2025,2.0,3.6,True,Probably second-hand
+SIPRI-001624,Sweden,Canada,Skeldar,reconnaissance drone,Reconnaissance,2019,2020,2020-2025,3.5,0.7,True,Skeldar V-200 version; incl for use on DeWolff patrol ships; designated CU-176 Gargoyle in Canada
+SIPRI-001624,Sweden,Canada,Skeldar,reconnaissance drone,Reconnaissance,2019,2021,2020-2025,3.5,0.7,True,Skeldar V-200 version; incl for use on DeWolff patrol ships; designated CU-176 Gargoyle in Canada
+SIPRI-001752,Turkiye,Chad,Aksungur,armed drone,Armed,2023,2024,2020-2025,1.0,4.0,True,
+SIPRI-001754,Turkiye,Chad,Anka-S,armed drone,Armed,2022,2023,2020-2025,2.0,6.0,False,
+SIPRI-001847,Israel,Chile,Hermes-900,reconnaissance drone,Reconnaissance,2011,2013,2010-2014,3.0,9.0,True,$40 m deal
+SIPRI-002180,Israel,Colombia,Hermes-450,reconnaissance drone,Reconnaissance,2012,2013,2010-2014,3.0,6.0,True,
+SIPRI-002199,Israel,Colombia,Hermes-900,reconnaissance drone,Reconnaissance,2012,2014,2010-2014,1.0,3.0,False,
+SIPRI-002328,Turkiye,Croatia,Bayraktar TB-2,armed drone,Armed,2024,2025,2020-2025,6.0,14.4,False,EUR67 m deal
+SIPRI-002365,Israel,Cyprus,Aerostar,reconnaissance drone,Reconnaissance,2018,2019,2015-2019,4.0,0.4,False,EUR12 m deal; for maritime patrol
+SIPRI-002588,Turkiye,Djibouti,Bayraktar TB-2,armed drone,Armed,2022,2022,2020-2025,2.0,4.8,True,
+SIPRI-002630,Belarus,DR Congo,Berkut-BM,one-way attack drone,One-way attack,2024,2024,2020-2025,20.0,0.4,True,
+SIPRI-002649,China,DR Congo,CH-4B,armed drone,Armed,2023,2023,2020-2025,4.5,18.0,True,
+SIPRI-002649,China,DR Congo,CH-4B,armed drone,Armed,2023,2024,2020-2025,4.5,18.0,True,
+SIPRI-002763,China,Egypt,Wing Loong-1,armed drone,Armed,2016,2016,2015-2019,3.333333333333333,10.0,True,
+SIPRI-002763,China,Egypt,Wing Loong-1,armed drone,Armed,2016,2017,2015-2019,3.333333333333333,10.0,True,
+SIPRI-002763,China,Egypt,Wing Loong-1,armed drone,Armed,2016,2018,2015-2019,3.333333333333333,10.0,True,
+SIPRI-002790,China,Egypt,ASN-209,reconnaissance drone,Reconnaissance,2010,2012,2010-2014,6.0,1.2,True,Produced under licence in Egypt
+SIPRI-002790,China,Egypt,ASN-209,reconnaissance drone,Reconnaissance,2010,2013,2010-2014,6.0,1.2,True,Produced under licence in Egypt
+SIPRI-002790,China,Egypt,ASN-209,reconnaissance drone,Reconnaissance,2010,2014,2010-2014,6.0,1.2,True,Produced under licence in Egypt
+SIPRI-003087,China,Ethiopia,Wing Loong-1,armed drone,Armed,2021,2021,2020-2025,2.0,6.0,True,
+SIPRI-003090,Iran,Ethiopia,Mohajer-6,armed drone,Armed,2020,2021,2020-2025,1.0,0.15,True,
+SIPRI-003124,Turkiye,Ethiopia,Akinci,armed drone,Armed,2022,2024,2020-2025,1.0,4.5,True,Akinci-A version
+SIPRI-003127,Turkiye,Ethiopia,Bayraktar TB-2,armed drone,Armed,2021,2021,2020-2025,4.0,9.6,True,
+SIPRI-003258,United States,France,MQ-9 Reaper,armed drone,Armed,2021,2025,2020-2025,2.0,15.0,True,MQ-9 Block-5 version
+SIPRI-003269,Israel,France,Heron,reconnaissance drone,Reconnaissance,2009,2010,2010-2014,1.0,3.0,False,$34 m deal (incl 1 control station); French designation Harfang; equipped with French surveillance system
+SIPRI-003287,United States,France,MQ-9 Reaper,reconnaissance drone,Reconnaissance,2013,2013,2010-2014,1.5,9.75,False,$600 m deal; MQ-9 Block-1 version (to be modified to armed version 2019-2020)
+SIPRI-003287,United States,France,MQ-9 Reaper,reconnaissance drone,Reconnaissance,2013,2015,2015-2019,1.5,9.75,False,$600 m deal; MQ-9 Block-1 version (to be modified to armed version 2019-2020)
+SIPRI-003287,United States,France,MQ-9 Reaper,reconnaissance drone,Reconnaissance,2013,2016,2015-2019,1.5,9.75,False,$600 m deal; MQ-9 Block-1 version (to be modified to armed version 2019-2020)
+SIPRI-003287,United States,France,MQ-9 Reaper,reconnaissance drone,Reconnaissance,2013,2017,2015-2019,1.5,9.75,False,$600 m deal; MQ-9 Block-1 version (to be modified to armed version 2019-2020)
+SIPRI-003307,Austria,France,Camcopter S-100,reconnaissance drone,Reconnaissance,2020,2020,2020-2025,4.0,0.8,False,For use on Mistral amphibious assault ships
+SIPRI-003308,Austria,France,Camcopter S-100,reconnaissance drone,Reconnaissance,2011,2012,2010-2014,1.0,0.2,False,
+SIPRI-003309,Austria,France,Camcopter S-100,reconnaissance drone,Reconnaissance,2018,2018,2015-2019,1.0,0.2,False,
+SIPRI-003312,United States,France,MQ-9 Reaper,reconnaissance drone,Reconnaissance,2020,2020,2020-2025,1.0,2.6,False,Probably second-hand; lease; MQ-9 Block-1 version
+SIPRI-003325,United States,France,MQ-9 Reaper,armed drone,Armed,2015,2020,2020-2025,6.0,45.0,True,$151 m deal; MQ-9 Block-5 version
+SIPRI-003363,Poland,Georgia,Warmate,one-way attack drone,One-way attack,2022,2023,2020-2025,50.0,0.5,True,Produced under licence in Georgia
+SIPRI-003363,Poland,Georgia,Warmate,one-way attack drone,One-way attack,2022,2024,2020-2025,50.0,0.5,True,Produced under licence in Georgia
+SIPRI-003476,Israel,Germany,Heron-TP,armed reconnaissance drone,Reconnaissance,2018,2021,2020-2025,5.0,47.5,False,$600m 9-year lease (via German company)
+SIPRI-003478,Israel,Germany,Heron,reconnaissance drone,Reconnaissance,2021,2021,2020-2025,1.0,3.0,False,Lease for use with German EU peacekeeping forces in Mali
+SIPRI-003481,Israel,Germany,Heron,reconnaissance drone,Reconnaissance,2016,2016,2015-2019,3.0,9.0,True,Lease for use with German EU peacekeeping forces in Mali
+SIPRI-003509,Israel,Germany,Heron,reconnaissance drone,Reconnaissance,2009,2010,2010-2014,2.5,7.5,True,'SAATEG-ZwL' programme; leased for use in Afghanistan
+SIPRI-003509,Israel,Germany,Heron,reconnaissance drone,Reconnaissance,2009,2011,2010-2014,2.5,7.5,True,'SAATEG-ZwL' programme; leased for use in Afghanistan
+SIPRI-003625,Israel,Greece,Heron,maritime patrol drone,Reconnaissance,2021,2021,2020-2025,2.0,6.0,False,Probably second-hand; lease
+SIPRI-003730,Israel,Greece,Heron,maritime patrol drone,Reconnaissance,2020,2020,2020-2025,2.0,6.0,False,Probably second-hand; $39 m 3-year lease
+SIPRI-003898,Iran,Houthi rebels (Yemen)*,Shahed-136,one-way attack drone,One-way attack,2022,2023,2020-2025,10.0,0.4,True,Houthi designation Waid-2; probably aid
+SIPRI-003899,Iran,Houthi rebels (Yemen)*,Sammad-3,one-way attack drone,One-way attack,2018,2019,2015-2019,9.166666666666666,0.3666666666666667,True,
+SIPRI-003899,Iran,Houthi rebels (Yemen)*,Sammad-3,one-way attack drone,One-way attack,2018,2020,2020-2025,9.166666666666666,0.3666666666666667,True,
+SIPRI-003899,Iran,Houthi rebels (Yemen)*,Sammad-3,one-way attack drone,One-way attack,2018,2021,2020-2025,9.166666666666666,0.3666666666666667,True,
+SIPRI-003899,Iran,Houthi rebels (Yemen)*,Sammad-3,one-way attack drone,One-way attack,2018,2022,2020-2025,9.166666666666666,0.3666666666666667,True,
+SIPRI-003899,Iran,Houthi rebels (Yemen)*,Sammad-3,one-way attack drone,One-way attack,2018,2023,2020-2025,9.166666666666666,0.3666666666666667,True,
+SIPRI-003899,Iran,Houthi rebels (Yemen)*,Sammad-3,one-way attack drone,One-way attack,2018,2024,2020-2025,9.166666666666666,0.3666666666666667,True,
+SIPRI-003902,Iran,Houthi rebels (Yemen)*,Ababil-3,(armed) reconnaissance drone,Reconnaissance,2016,2017,2015-2019,5.0,1.0,True,Aid; Houthi desgination Qasef-1; incl some modified to surface-to-surface missile (1-way attack drone or suicide drone); possibly incl assembly or production under licence by Houthis
+SIPRI-003902,Iran,Houthi rebels (Yemen)*,Ababil-3,(armed) reconnaissance drone,Reconnaissance,2016,2018,2015-2019,5.0,1.0,True,Aid; Houthi desgination Qasef-1; incl some modified to surface-to-surface missile (1-way attack drone or suicide drone); possibly incl assembly or production under licence by Houthis
+SIPRI-003902,Iran,Houthi rebels (Yemen)*,Ababil-3,(armed) reconnaissance drone,Reconnaissance,2016,2019,2015-2019,5.0,1.0,True,Aid; Houthi desgination Qasef-1; incl some modified to surface-to-surface missile (1-way attack drone or suicide drone); possibly incl assembly or production under licence by Houthis
+SIPRI-003902,Iran,Houthi rebels (Yemen)*,Ababil-3,(armed) reconnaissance drone,Reconnaissance,2016,2020,2020-2025,5.0,1.0,True,Aid; Houthi desgination Qasef-1; incl some modified to surface-to-surface missile (1-way attack drone or suicide drone); possibly incl assembly or production under licence by Houthis
+SIPRI-003902,Iran,Houthi rebels (Yemen)*,Ababil-3,(armed) reconnaissance drone,Reconnaissance,2016,2021,2020-2025,5.0,1.0,True,Aid; Houthi desgination Qasef-1; incl some modified to surface-to-surface missile (1-way attack drone or suicide drone); possibly incl assembly or production under licence by Houthis
+SIPRI-003904,Iran,Houthi rebels (Yemen)*,Sammad-2,reconnaissance drone,Reconnaissance,2018,2018,2015-2019,3.333333333333333,0.3333333333333333,True,Probably some modified by Houthi rebels as one-way-attack drone
+SIPRI-003904,Iran,Houthi rebels (Yemen)*,Sammad-2,reconnaissance drone,Reconnaissance,2018,2019,2015-2019,3.333333333333333,0.3333333333333333,True,Probably some modified by Houthi rebels as one-way-attack drone
+SIPRI-003904,Iran,Houthi rebels (Yemen)*,Sammad-2,reconnaissance drone,Reconnaissance,2018,2020,2020-2025,3.333333333333333,0.3333333333333333,True,Probably some modified by Houthi rebels as one-way-attack drone
+SIPRI-003909,Iran,Houthi rebels (Yemen)*,Shahed-131,one-way attack drone,One-way attack,2019,2019,2015-2019,5.0,0.3,True,Houthi designation Waid-1; probably aid
+SIPRI-003909,Iran,Houthi rebels (Yemen)*,Shahed-131,one-way attack drone,One-way attack,2019,2020,2020-2025,5.0,0.3,True,Houthi designation Waid-1; probably aid
+SIPRI-003909,Iran,Houthi rebels (Yemen)*,Shahed-131,one-way attack drone,One-way attack,2019,2021,2020-2025,5.0,0.3,True,Houthi designation Waid-1; probably aid
+SIPRI-003909,Iran,Houthi rebels (Yemen)*,Shahed-131,one-way attack drone,One-way attack,2019,2022,2020-2025,5.0,0.3,True,Houthi designation Waid-1; probably aid
+SIPRI-003909,Iran,Houthi rebels (Yemen)*,Shahed-131,one-way attack drone,One-way attack,2019,2023,2020-2025,5.0,0.3,True,Houthi designation Waid-1; probably aid
+SIPRI-003913,Israel,Hungary,Hero-30,loitering munition,Loitering munition,2023,2024,2020-2025,25.0,0.5,True,For Lynx infantry fighting vehicles; from production line in Italy
+SIPRI-003913,Israel,Hungary,Hero-30,loitering munition,Loitering munition,2023,2025,2020-2025,25.0,0.5,True,For Lynx infantry fighting vehicles; from production line in Italy
+SIPRI-004056,Israel,India,Heron,reconnaissance drone,Reconnaissance,2009,2012,2010-2014,8.0,24.0,True,INR11.2 b ($239 m) deal
+SIPRI-004056,Israel,India,Heron,reconnaissance drone,Reconnaissance,2009,2013,2010-2014,8.0,24.0,True,INR11.2 b ($239 m) deal
+SIPRI-004124,Israel,India,Searcher,reconnaissance drone,Reconnaissance,2010,2011,2010-2014,2.0,0.6,True,Searcher-2 version
+SIPRI-004145,Israel,India,Heron,maritime patrol drone,Reconnaissance,2010,2011,2010-2014,2.0,15.0,True,Part of INR7 b ($152 m) deal
+SIPRI-004153,Israel,India,Heron,reconnaissance drone,Reconnaissance,2015,2016,2015-2019,7.5,22.5,True,INR12 b ($200 m) deal
+SIPRI-004153,Israel,India,Heron,reconnaissance drone,Reconnaissance,2015,2017,2015-2019,7.5,22.5,True,INR12 b ($200 m) deal
+SIPRI-004172,Israel,India,Hermes-900,reconnaissance drone,Reconnaissance,2018,2022,2020-2025,5.0,15.0,True,Produced under licence in India as Drishti-10 Starliner
+SIPRI-004172,Israel,India,Hermes-900,reconnaissance drone,Reconnaissance,2018,2023,2020-2025,5.0,15.0,True,Produced under licence in India as Drishti-10 Starliner
+SIPRI-004172,Israel,India,Hermes-900,reconnaissance drone,Reconnaissance,2018,2024,2020-2025,5.0,15.0,True,Produced under licence in India as Drishti-10 Starliner
+SIPRI-004198,Israel,India,Harop,loitering munition,Loitering munition,2009,2013,2010-2014,25.0,15.0,True,$100 m deal
+SIPRI-004198,Israel,India,Harop,loitering munition,Loitering munition,2009,2014,2010-2014,25.0,15.0,True,$100 m deal
+SIPRI-004271,United States,India,MQ-9 Reaper,reconnaissance drone,Reconnaissance,2020,2020,2020-2025,2.0,13.0,False,Lease
+SIPRI-004334,Poland,India,Warmate,one-way attack drone,One-way attack,2020,2022,2020-2025,100.0,1.0,True,
+SIPRI-004349,Israel,India,Heron-2,reconnaissance drone,Reconnaissance,2022,2022,2020-2025,2.0,6.5,True,
+SIPRI-004349,Israel,India,Heron-2,reconnaissance drone,Reconnaissance,2022,2023,2020-2025,2.0,6.5,True,
+SIPRI-004414,China,Indonesia,CH-4B,armed drone,Armed,2017,2019,2015-2019,3.0,12.0,True,
+SIPRI-004414,China,Indonesia,CH-4B,armed drone,Armed,2017,2020,2020-2025,3.0,12.0,True,
+SIPRI-004526,Israel,Indonesia,Searcher,reconnaissance drone,Reconnaissance,2006,2012,2010-2014,4.0,1.2,True,Searcher-2 version; ordered via Philippine company
+SIPRI-004556,Turkiye,Indonesia,Anka-S,armed drone,Armed,2023,2025,2020-2025,3.0,9.0,True,$300 m deal; incl 6 assembled in Indonesia; delivery planned by 2026
+SIPRI-004660,Sweden,Indonesia,Skeldar,reconnaissance drone,Reconnaissance,2016,2017,2015-2019,1.0,0.2,True,Skeldar V-200 version
+SIPRI-004738,China,Iraq,CH-4B,armed drone,Armed,2014,2015,2015-2019,10.0,40.0,True,
+SIPRI-004738,China,Iraq,CH-4B,armed drone,Armed,2014,2016,2015-2019,10.0,40.0,True,
+SIPRI-004744,China,Iraq,CH-5,armed drone,Armed,2023,2024,2020-2025,1.0,7.5,False,
+SIPRI-004832,Iran,Iraq,Mohajer-6,armed drone,Armed,2020,2020,2020-2025,3.0,0.45,True,
+SIPRI-005081,United States,Italy,MQ-9 Reaper,reconnaissance drone,Reconnaissance,2008,2010,2010-2014,2.0,13.0,False,RQ-9 (RQ-1B) version
+SIPRI-005141,United States,Italy,MQ-9 Reaper,reconnaissance drone,Reconnaissance,2009,2010,2010-2014,2.0,13.0,False,$81 m deal; RQ-9 (RQ-1B) version
+SIPRI-005151,United States,Italy,MQ-9 Reaper,reconnaissance drone,Reconnaissance,2011,2012,2010-2014,2.0,13.0,False,RQ-9 (RQ-1B) version
+SIPRI-005162,United States,Italy,RQ-1 Predator,reconnaissance drone,Reconnaissance,2014,2015,2015-2019,2.0,4.0,True,
+SIPRI-005178,United States,Italy,RQ-7 Shadow-200,reconnaissance drone,Reconnaissance,2010,2015,2015-2019,16.0,1.6,True,EUR51 m deal; for 4 Shadow-200 UAV systems
+SIPRI-005302,United States,Japan,RQ-4A Global Hawk,reconnaissance drone,Reconnaissance,2017,2022,2020-2025,3.0,105.0,False,RQ-4 Block-30 (RQ-4B) version
+SIPRI-005381,China,Jordan,CH-4B,armed drone,Armed,2015,2016,2015-2019,6.0,24.0,False,
+SIPRI-005382,Austria,Jordan,Camcopter S-100,reconnaissance drone,Reconnaissance,2010,2011,2010-2014,6.0,1.2,True,
+SIPRI-005382,Austria,Jordan,Camcopter S-100,reconnaissance drone,Reconnaissance,2010,2012,2010-2014,6.0,1.2,True,
+SIPRI-005420,Italy,Jordan,Falco,reconnaissance drone,Reconnaissance,2013,2014,2010-2014,4.0,0.8,True,
+SIPRI-005593,Turkiye,Kazakhstan,Anka-S,armed drone,Armed,2021,2022,2020-2025,1.5,4.5,True,
+SIPRI-005593,Turkiye,Kazakhstan,Anka-S,armed drone,Armed,2021,2023,2020-2025,1.5,4.5,True,
+SIPRI-005594,China,Kazakhstan,Wing Loong-1,armed drone,Armed,2015,2016,2015-2019,3.0,9.0,False,
+SIPRI-005602,Turkiye,Kenya,Bayraktar TB-2,armed drone,Armed,2024,2024,2020-2025,6.0,14.4,True,
+SIPRI-005640,Turkiye,Kosovo,Bayraktar TB-2,armed drone,Armed,2022,2023,2020-2025,5.0,12.0,False,
+SIPRI-005703,Turkiye,Kuwait,Bayraktar TB-2,armed drone,Armed,2023,2025,2020-2025,18.0,43.2,True,$370 m deal
+SIPRI-005729,Turkiye,Kyrgyzstan,Akinci,armed drone,Armed,2022,2022,2020-2025,2.0,9.0,True,Akinci-A version
+SIPRI-005740,Turkiye,Kyrgyzstan,Anka-S,armed drone,Armed,2022,2023,2020-2025,2.0,6.0,True,
+SIPRI-005741,Turkiye,Kyrgyzstan,Aksungur,armed drone,Armed,2022,2023,2020-2025,2.0,8.0,True,
+SIPRI-005743,Turkiye,Kyrgyzstan,Bayraktar TB-2,armed drone,Armed,2021,2021,2020-2025,2.0,4.8,True,
+SIPRI-005743,Turkiye,Kyrgyzstan,Bayraktar TB-2,armed drone,Armed,2021,2022,2020-2025,2.0,4.8,True,
+SIPRI-005747,China,Laos,CH-4B,armed drone,Armed,2018,2019,2015-2019,2.0,8.0,False,Designation uncertain (reported as 'unmanned combat aerial vehicles')
+SIPRI-005828,Italy,Lebanon,Falco,reconnaissance drone,Reconnaissance,2013,2014,2010-2014,3.0,0.6,True,
+SIPRI-005905,Austria,Libya,Camcopter S-100,reconnaissance drone,Reconnaissance,2009,2011,2010-2014,4.0,0.8,False,
+SIPRI-005907,Turkiye,Libya,Bayraktar TB-2,armed drone,Armed,2019,2019,2015-2019,12.0,28.8,True,
+SIPRI-005924,Turkiye,Libya,Akinci,armed drone,Armed,2023,2024,2020-2025,1.0,4.5,True,
+SIPRI-005952,United States,Lithuania,Switchblade-600,loitering munition,Loitering munition,2022,2024,2020-2025,50.0,7.5,True,
+SIPRI-006125,Austria,Malaysia,Camcopter S-100,reconnaissance drone,Reconnaissance,2018,2018,2015-2019,2.0,0.4,True,
+SIPRI-006176,Turkiye,Maldives,Bayraktar TB-2,armed drone,Armed,2023,2024,2020-2025,3.0,7.2,False,$37 m deal
+SIPRI-006232,Turkiye,Mali,Bayraktar TB-2,armed drone,Armed,2022,2022,2020-2025,3.25,7.8,True,
+SIPRI-006232,Turkiye,Mali,Bayraktar TB-2,armed drone,Armed,2022,2023,2020-2025,3.25,7.8,True,
+SIPRI-006232,Turkiye,Mali,Bayraktar TB-2,armed drone,Armed,2022,2024,2020-2025,3.25,7.8,True,
+SIPRI-006232,Turkiye,Mali,Bayraktar TB-2,armed drone,Armed,2022,2025,2020-2025,3.25,7.8,True,
+SIPRI-006234,Turkiye,Mali,Akinci,armed drone,Armed,2023,2024,2020-2025,2.0,9.0,True,
+SIPRI-006264,China,Mauritania,BZK-005E,reconnaissance drone,Reconnaissance,2023,2024,2020-2025,2.0,7.0,True,BZK-005E version
+SIPRI-006362,Israel,Mexico,Dominator-2,reconnaissance drone,Reconnaissance,2015,2015,2015-2019,1.0,4.0,True,
+SIPRI-006362,Israel,Mexico,Dominator-2,reconnaissance drone,Reconnaissance,2015,2016,2015-2019,1.0,4.0,True,
+SIPRI-006432,Israel,Mexico,Aerostar,reconnaissance drone,Reconnaissance,2017,2017,2015-2019,2.0,0.2,True,
+SIPRI-006475,France,Morocco,Heron,reconnaissance drone,Reconnaissance,2013,2014,2010-2014,3.0,3.6,True,Second-hand; part of Harfang UAV system
+SIPRI-006484,Turkiye,Morocco,Bayraktar TB-2,armed drone,Armed,2021,2024,2020-2025,6.0,14.4,True,
+SIPRI-006550,United Arab Emirates,Morocco,Wing Loong-1,armed drone,Armed,2020,2020,2020-2025,3.0,3.6,True,Probbaly second-hand; probably aid
+SIPRI-006553,Turkiye,Morocco,Bayraktar TB-2,armed drone,Armed,2021,2021,2020-2025,13.0,31.2,True,MAD626 m ($70 m) deal
+SIPRI-006570,China,Morocco,Wing Loong-2,armed drone,Armed,2022,2022,2020-2025,1.0,4.0,True,
+SIPRI-006570,China,Morocco,Wing Loong-2,armed drone,Armed,2022,2023,2020-2025,1.0,4.0,True,
+SIPRI-006578,Turkiye,Morocco,Akinci,armed drone,Armed,2024,2025,2020-2025,2.0,9.0,True,
+SIPRI-006641,Austria,Myanmar,Camcopter S-100,reconnaissance drone,Reconnaissance,2017,2018,2015-2019,5.0,1.0,True,EUR87 m deal
+SIPRI-006732,China,Myanmar,CH-3,armed drone,Armed,2013,2014,2010-2014,6.0,14.4,True,
+SIPRI-006732,China,Myanmar,CH-3,armed drone,Armed,2013,2015,2015-2019,6.0,14.4,True,
+SIPRI-006763,China,Namibia,ASN-209,reconnaissance drone,Reconnaissance,2024,2025,2020-2025,1.0,0.2,True,
+SIPRI-006776,United States,NATO**,RQ-4A Global Hawk,reconnaissance drone,Reconnaissance,2012,2019,2015-2019,2.5,87.5,False,Part of EUR1.2 b 'NATO AGS' programme; RQ-4D-40 version
+SIPRI-006776,United States,NATO**,RQ-4A Global Hawk,reconnaissance drone,Reconnaissance,2012,2020,2020-2025,2.5,87.5,False,Part of EUR1.2 b 'NATO AGS' programme; RQ-4D-40 version
+SIPRI-006969,United States,Netherlands,MQ-9 Reaper,armed drone,Armed,2018,2022,2020-2025,4.0,30.0,False,MQ-9A Block-5 version
+SIPRI-007045,Turkiye,Niger,Aksungur,armed drone,Armed,2024,2025,2020-2025,1.0,4.0,True,
+SIPRI-007052,Turkiye,Niger,Bayraktar TB-2,armed drone,Armed,2021,2022,2020-2025,6.0,14.4,False,
+SIPRI-007074,China,Nigeria,CH-3,armed drone,Armed,2020,2021,2020-2025,2.0,4.8,True,
+SIPRI-007087,United Arab Emirates,Nigeria,Yabhon Flash-20,reconnaissance drone,Reconnaissance,2015,2020,2020-2025,1.0,3.25,True,
+SIPRI-007135,China,Nigeria,CH-3,armed drone,Armed,2014,2014,2010-2014,5.0,12.0,True,
+SIPRI-007166,China,Nigeria,Wing Loong-2,armed drone,Armed,2020,2020,2020-2025,2.5,10.0,True,
+SIPRI-007166,China,Nigeria,Wing Loong-2,armed drone,Armed,2020,2023,2020-2025,2.5,10.0,True,
+SIPRI-007179,China,Nigeria,CH-4B,armed drone,Armed,2020,2021,2020-2025,4.0,16.0,True,
+SIPRI-007181,China,Nigeria,AR-500,reconnaissance drone,Reconnaissance,2022,2022,2020-2025,4.0,2.0,True,AR-500B version
+SIPRI-007424,Austria,OSCE**,Camcopter S-100,reconnaissance drone,Reconnaissance,2014,2014,2010-2014,3.0,0.6,True,For OSCE observation misison in eastern Ukraine
+SIPRI-007424,Austria,OSCE**,Camcopter S-100,reconnaissance drone,Reconnaissance,2014,2015,2015-2019,3.0,0.6,True,For OSCE observation misison in eastern Ukraine
+SIPRI-007451,China,Pakistan,Wing Loong-2,armed drone,Armed,2018,2021,2020-2025,4.6000000000000005,18.4,True,Possibly assembles or produced under licenec in Pakistan
+SIPRI-007451,China,Pakistan,Wing Loong-2,armed drone,Armed,2018,2022,2020-2025,4.6000000000000005,18.4,True,Possibly assembles or produced under licenec in Pakistan
+SIPRI-007451,China,Pakistan,Wing Loong-2,armed drone,Armed,2018,2023,2020-2025,4.6000000000000005,18.4,True,Possibly assembles or produced under licenec in Pakistan
+SIPRI-007451,China,Pakistan,Wing Loong-2,armed drone,Armed,2018,2024,2020-2025,4.6000000000000005,18.4,True,Possibly assembles or produced under licenec in Pakistan
+SIPRI-007451,China,Pakistan,Wing Loong-2,armed drone,Armed,2018,2025,2020-2025,4.6000000000000005,18.4,True,Possibly assembles or produced under licenec in Pakistan
+SIPRI-007497,Italy,Pakistan,Falco,reconnaissance drone,Reconnaissance,2009,2010,2010-2014,12.5,2.5,True,Incl production of components and assembly in Pakistan
+SIPRI-007497,Italy,Pakistan,Falco,reconnaissance drone,Reconnaissance,2009,2011,2010-2014,12.5,2.5,True,Incl production of components and assembly in Pakistan
+SIPRI-007580,Turkiye,Pakistan,Bayraktar TB-2,armed drone,Armed,2021,2022,2020-2025,3.0,7.2,True,
+SIPRI-007580,Turkiye,Pakistan,Bayraktar TB-2,armed drone,Armed,2021,2023,2020-2025,3.0,7.2,True,
+SIPRI-007580,Turkiye,Pakistan,Bayraktar TB-2,armed drone,Armed,2021,2024,2020-2025,3.0,7.2,True,
+SIPRI-007590,Turkiye,Pakistan,Akinci,armed drone,Armed,2022,2023,2020-2025,1.5,6.75,True,
+SIPRI-007590,Turkiye,Pakistan,Akinci,armed drone,Armed,2022,2024,2020-2025,1.5,6.75,True,
+SIPRI-007598,China,Pakistan,CH-4A,reconnaissance drone,Reconnaissance,2019,2021,2020-2025,5.0,15.0,True,
+SIPRI-007598,China,Pakistan,CH-4A,reconnaissance drone,Reconnaissance,2019,2022,2020-2025,5.0,15.0,True,
+SIPRI-007610,China,Pakistan,CH-3,armed drone,Armed,2011,2013,2010-2014,7.142857142857142,17.142857142857142,True,Incl production under licence in Pakistan as Burraq and Shahpar
+SIPRI-007610,China,Pakistan,CH-3,armed drone,Armed,2011,2014,2010-2014,7.142857142857142,17.142857142857142,True,Incl production under licence in Pakistan as Burraq and Shahpar
+SIPRI-007610,China,Pakistan,CH-3,armed drone,Armed,2011,2015,2015-2019,7.142857142857142,17.142857142857142,True,Incl production under licence in Pakistan as Burraq and Shahpar
+SIPRI-007610,China,Pakistan,CH-3,armed drone,Armed,2011,2016,2015-2019,7.142857142857142,17.142857142857142,True,Incl production under licence in Pakistan as Burraq and Shahpar
+SIPRI-007610,China,Pakistan,CH-3,armed drone,Armed,2011,2017,2015-2019,7.142857142857142,17.142857142857142,True,Incl production under licence in Pakistan as Burraq and Shahpar
+SIPRI-007610,China,Pakistan,CH-3,armed drone,Armed,2011,2018,2015-2019,7.142857142857142,17.142857142857142,True,Incl production under licence in Pakistan as Burraq and Shahpar
+SIPRI-007610,China,Pakistan,CH-3,armed drone,Armed,2011,2019,2015-2019,7.142857142857142,17.142857142857142,True,Incl production under licence in Pakistan as Burraq and Shahpar
+SIPRI-007627,China,Pakistan,Wing Loong-1,armed drone,Armed,2015,2015,2015-2019,5.0,15.0,True,
+SIPRI-007830,Israel,Philippines,Hermes-900,reconnaissance drone,Reconnaissance,2019,2019,2015-2019,4.5,13.5,True,Part of 3 Hermes-900 systems
+SIPRI-007830,Israel,Philippines,Hermes-900,reconnaissance drone,Reconnaissance,2019,2020,2020-2025,4.5,13.5,True,Part of 3 Hermes-900 systems
+SIPRI-007832,Israel,Philippines,Hermes-450,reconnaissance drone,Reconnaissance,2018,2019,2015-2019,4.0,8.0,True,Incl 1 delivered for free by producer
+SIPRI-007974,Turkiye,Poland,Bayraktar TB-2,armed drone,Armed,2021,2022,2020-2025,8.0,19.2,False,$268 m deal
+SIPRI-007974,Turkiye,Poland,Bayraktar TB-2,armed drone,Armed,2021,2023,2020-2025,8.0,19.2,False,$268 m deal
+SIPRI-007974,Turkiye,Poland,Bayraktar TB-2,armed drone,Armed,2021,2024,2020-2025,8.0,19.2,False,$268 m deal
+SIPRI-008083,United States,Poland,MQ-9 Reaper,reconnaissance drone,Reconnaissance,2022,2022,2020-2025,2.0,5.2,True,Second-hand; $71 m lease
+SIPRI-008229,Turkiye,Qatar,Bayraktar TB-2,armed drone,Armed,2018,2019,2015-2019,6.0,14.4,True,Armed Bayraktar-2 version
+SIPRI-008390,Turkiye,Romania,Bayraktar TB-2,armed drone,Armed,2023,2024,2020-2025,9.0,21.6,True,$321 m deal
+SIPRI-008390,Turkiye,Romania,Bayraktar TB-2,armed drone,Armed,2023,2025,2020-2025,9.0,21.6,True,$321 m deal
+SIPRI-008433,Iran,Russia,Shahed-131,one-way attack drone,One-way attack,2022,2022,2020-2025,100.0,6.0,True,Russian designation Geran-1
+SIPRI-008441,Israel,Russia,Searcher,reconnaissance drone,Reconnaissance,2009,2010,2010-2014,1.0,0.3,True,$12 m deal (part of $53 m deal); Searcher-2 version
+SIPRI-008442,Israel,Russia,I-View-150,reconnaissance drone,Reconnaissance,2009,2010,2010-2014,4.0,0.4,True,$37 m deal (part of $50-53 m deal)
+SIPRI-008446,Israel,Russia,Searcher,reconnaissance drone,Reconnaissance,2010,2013,2010-2014,5.0,1.5,True,Searcher-2 version; assembled/produced in Russia; Russian designation Forpost
+SIPRI-008446,Israel,Russia,Searcher,reconnaissance drone,Reconnaissance,2010,2014,2010-2014,5.0,1.5,True,Searcher-2 version; assembled/produced in Russia; Russian designation Forpost
+SIPRI-008458,Iran,Russia,Shahed-136,one-way attack drone,One-way attack,2022,2022,2020-2025,1650.0,66.0,True,Bought for use against Ukraine; Russian designation Geran-2; incl assembly and production under licence in Russia
+SIPRI-008458,Iran,Russia,Shahed-136,one-way attack drone,One-way attack,2022,2023,2020-2025,1650.0,66.0,True,Bought for use against Ukraine; Russian designation Geran-2; incl assembly and production under licence in Russia
+SIPRI-008458,Iran,Russia,Shahed-136,one-way attack drone,One-way attack,2022,2024,2020-2025,1650.0,66.0,True,Bought for use against Ukraine; Russian designation Geran-2; incl assembly and production under licence in Russia
+SIPRI-008458,Iran,Russia,Shahed-136,one-way attack drone,One-way attack,2022,2025,2020-2025,1650.0,66.0,True,Bought for use against Ukraine; Russian designation Geran-2; incl assembly and production under licence in Russia
+SIPRI-008459,Iran,Russia,Mohajer-6,armed drone,Armed,2022,2022,2020-2025,20.0,3.0,True,Bought for use against Ukraine
+SIPRI-008545,Turkiye,Saudi Arabia,Karayel,armed drone,Armed,2020,2020,2020-2025,3.0,4.5,True,
+SIPRI-008558,China,Saudi Arabia,CH-4A,reconnaissance drone,Reconnaissance,2017,2018,2015-2019,5.0,15.0,True,Produced under licence in Saudi Arabia
+SIPRI-008560,China,Saudi Arabia,CH-4B,armed drone,Armed,2014,2015,2015-2019,5.0,20.0,True,
+SIPRI-008560,China,Saudi Arabia,CH-4B,armed drone,Armed,2014,2016,2015-2019,5.0,20.0,True,
+SIPRI-008560,China,Saudi Arabia,CH-4B,armed drone,Armed,2014,2017,2015-2019,5.0,20.0,True,
+SIPRI-008560,China,Saudi Arabia,CH-4B,armed drone,Armed,2014,2018,2015-2019,5.0,20.0,True,
+SIPRI-008583,China,Saudi Arabia,Wing Loong-2,armed drone,Armed,2017,2017,2015-2019,8.333333333333332,33.33333333333333,True,
+SIPRI-008583,China,Saudi Arabia,Wing Loong-2,armed drone,Armed,2017,2018,2015-2019,8.333333333333332,33.33333333333333,True,
+SIPRI-008583,China,Saudi Arabia,Wing Loong-2,armed drone,Armed,2017,2019,2015-2019,8.333333333333332,33.33333333333333,True,
+SIPRI-008583,China,Saudi Arabia,Wing Loong-2,armed drone,Armed,2017,2020,2020-2025,8.333333333333332,33.33333333333333,True,
+SIPRI-008583,China,Saudi Arabia,Wing Loong-2,armed drone,Armed,2017,2021,2020-2025,8.333333333333332,33.33333333333333,True,
+SIPRI-008583,China,Saudi Arabia,Wing Loong-2,armed drone,Armed,2017,2022,2020-2025,8.333333333333332,33.33333333333333,True,
+SIPRI-008648,Italy,Saudi Arabia,Falco,reconnaissance drone,Reconnaissance,2011,2012,2010-2014,4.0,0.8,True,Lease
+SIPRI-008683,China,Saudi Arabia,Wing Loong-1,armed drone,Armed,2014,2015,2015-2019,5.0,15.0,True,
+SIPRI-008683,China,Saudi Arabia,Wing Loong-1,armed drone,Armed,2014,2016,2015-2019,5.0,15.0,True,
+SIPRI-008683,China,Saudi Arabia,Wing Loong-1,armed drone,Armed,2014,2017,2015-2019,5.0,15.0,True,
+SIPRI-008865,China,Serbia,CH-92,(armed) reconnaissance drone,Reconnaissance,2019,2020,2020-2025,6.0,6.0,True,Possibly $30 m deal (incl technology transfers for development of Serbian Pegasus UAV); CH-92A version
+SIPRI-008888,China,Serbia,CH-95,(armed) reconnaissance drone,Reconnaissance,2022,2022,2020-2025,5.0,10.0,True,
+SIPRI-008888,China,Serbia,CH-95,(armed) reconnaissance drone,Reconnaissance,2022,2023,2020-2025,5.0,10.0,True,
+SIPRI-009000,Israel,Singapore,Heron,reconnaissance drone,Reconnaissance,2010,2012,2010-2014,5.0,15.0,True,
+SIPRI-009000,Israel,Singapore,Heron,reconnaissance drone,Reconnaissance,2010,2013,2010-2014,5.0,15.0,True,
+SIPRI-009172,Israel,South Korea,Heron,reconnaissance drone,Reconnaissance,2015,2016,2015-2019,3.0,9.0,True,KRW30 b deal
+SIPRI-009265,United States,South Korea,RQ-4A Global Hawk,reconnaissance drone,Reconnaissance,2014,2019,2015-2019,2.0,70.0,False,$657 m deal (incl production of components in South Korea); RQ-4B Block-30 version
+SIPRI-009265,United States,South Korea,RQ-4A Global Hawk,reconnaissance drone,Reconnaissance,2014,2020,2020-2025,2.0,70.0,False,$657 m deal (incl production of components in South Korea); RQ-4B Block-30 version
+SIPRI-009292,Austria,South Korea,Camcopter S-100,reconnaissance drone,Reconnaissance,2011,2012,2010-2014,3.0,0.6,True,
+SIPRI-009381,Poland,South Korea,Warmate,one-way attack drone,One-way attack,2024,2025,2020-2025,190.0,1.9,True,KRW14.6 b deal; Warmate-3 version
+SIPRI-009426,Israel,Spain,Orbiter-1K,loitering munition,Loitering munition,2018,2019,2015-2019,6.0,0.9,True,EUR3.1 m deal: Orbiter-3 version
+SIPRI-009455,United States,Spain,MQ-9 Reaper,armed drone,Armed,2016,2019,2015-2019,2.0,15.0,False,EUR158-161 m deal; incl for ASW; Spanish designation NR.05
+SIPRI-009455,United States,Spain,MQ-9 Reaper,armed drone,Armed,2016,2020,2020-2025,2.0,15.0,False,EUR158-161 m deal; incl for ASW; Spanish designation NR.05
+SIPRI-009503,Sweden,Spain,Skeldar,reconnaissance drone,Reconnaissance,2013,2013,2010-2014,2.0,0.4,True,
+SIPRI-009662,China,Sudan,CH-3,armed drone,Armed,2014,2015,2015-2019,5.0,12.0,True,
+SIPRI-009664,Iran,Sudan,Mohajer-6,armed drone,Armed,2023,2023,2020-2025,2.0,0.3,True,
+SIPRI-009707,China,Sudan,CH-4A,reconnaissance drone,Reconnaissance,2015,2016,2015-2019,2.5,7.5,True,
+SIPRI-009707,China,Sudan,CH-4A,reconnaissance drone,Reconnaissance,2015,2017,2015-2019,2.5,7.5,True,
+SIPRI-009725,Turkiye,Sudan,Akinci,armed drone,Armed,2025,2025,2020-2025,5.0,22.5,True,
+SIPRI-009727,Turkiye,Sudan,Bayraktar TB-2,armed drone,Armed,2023,2023,2020-2025,4.0,9.6,True,Part of $120 m deal; delivered via Mali
+SIPRI-009727,Turkiye,Sudan,Bayraktar TB-2,armed drone,Armed,2023,2024,2020-2025,4.0,9.6,True,Part of $120 m deal; delivered via Mali
+SIPRI-009729,Iran,Sudan,Ababil-3,(armed) reconnaissance drone,Reconnaissance,2023,2023,2020-2025,2.0,0.4,True,Possibly assembled or produced under licence in Sudan as Zagil-3
+SIPRI-009779,United States,Sweden,RQ-7 Shadow-200,reconnaissance drone,Reconnaissance,2010,2011,2010-2014,8.0,0.8,False,$31 m deal (part of $77 m deal incl 3-year training and support by Swedish company); Swedish designation AUV-3
+SIPRI-009845,United States,Switzerland,Centaur,light aircraft/reconnaissance drone,Reconnaissance,2012,2012,2010-2014,1.0,0.5,False,For testing of sensors and UAV technologies
+SIPRI-009853,Israel,Switzerland,Hermes-900,reconnaissance drone,Reconnaissance,2015,2023,2020-2025,6.0,18.0,True,CHF250 m ($260-280 m) 'ADS-15' ('UAS-15') programme; Hermes-900 StarLiner version
+SIPRI-009883,Iran,Syria,Ababil-3,(armed) reconnaissance drone,Reconnaissance,2010,2011,2010-2014,5.0,1.0,True,Possibly aid
+SIPRI-009883,Iran,Syria,Ababil-3,(armed) reconnaissance drone,Reconnaissance,2010,2012,2010-2014,5.0,1.0,True,Possibly aid
+SIPRI-009917,United States,Taiwan,Altius-600,loitering munition,Loitering munition,2025,2025,2020-2025,291.0,17.46,True,
+SIPRI-010043,Iran,Tajikistan,Ababil-T,armed drone,Armed,2021,2023,2020-2025,2.0,0.1999999999999999,True,Produced under licence in Tajikistan
+SIPRI-010043,Iran,Tajikistan,Ababil-T,armed drone,Armed,2021,2024,2020-2025,2.0,0.1999999999999999,True,Produced under licence in Tajikistan
+SIPRI-010043,Iran,Tajikistan,Ababil-T,armed drone,Armed,2021,2025,2020-2025,2.0,0.1999999999999999,True,Produced under licence in Tajikistan
+SIPRI-010125,Austria,Thailand,Camcopter S-100,reconnaissance drone,Reconnaissance,2022,2023,2020-2025,4.0,0.8,True,$17 m deal
+SIPRI-010182,Israel,Thailand,Aerostar,reconnaissance drone,Reconnaissance,2013,2015,2015-2019,5.0,0.5,True,
+SIPRI-010295,Israel,Thailand,Dominator-2,reconnaissance drone,Reconnaissance,2018,2023,2020-2025,3.0,12.0,True,THB895 m ($27 m) deal
+SIPRI-010313,Israel,Thailand,Hermes-450,reconnaissance drone,Reconnaissance,2017,2018,2015-2019,4.0,8.0,False,$28 m deal
+SIPRI-010330,Austria,Thailand,Camcopter S-100,reconnaissance drone,Reconnaissance,2019,2020,2020-2025,3.0,0.6,True,THB600 m ($19 m) deal
+SIPRI-010330,Austria,Thailand,Camcopter S-100,reconnaissance drone,Reconnaissance,2019,2021,2020-2025,3.0,0.6,True,THB600 m ($19 m) deal
+SIPRI-010346,Turkiye,Togo,Bayraktar TB-2,armed drone,Armed,2021,2022,2020-2025,2.0,4.8,True,
+SIPRI-010362,Austria,Tunisia,Camcopter S-100,reconnaissance drone,Reconnaissance,2017,2018,2015-2019,2.0,0.4,True,
+SIPRI-010385,Turkiye,Tunisia,Anka-B,reconnaissance drone,Reconnaissance,2020,2021,2020-2025,1.6666666666666663,5.0,False,$80 m deal (incl 3 ground control stations); unarmed Anka-S version
+SIPRI-010385,Turkiye,Tunisia,Anka-B,reconnaissance drone,Reconnaissance,2020,2022,2020-2025,1.6666666666666663,5.0,False,$80 m deal (incl 3 ground control stations); unarmed Anka-S version
+SIPRI-010385,Turkiye,Tunisia,Anka-B,reconnaissance drone,Reconnaissance,2020,2023,2020-2025,1.6666666666666663,5.0,False,$80 m deal (incl 3 ground control stations); unarmed Anka-S version
+SIPRI-010599,Israel,Turkiye,Heron,reconnaissance drone,Reconnaissance,2005,2010,2010-2014,10.0,30.0,True,$183 m deal (offsets 30%); delivery delayed 2 years after complications with integration of Turkish systems
+SIPRI-010615,Turkiye,Turkmenistan,Bayraktar TB-2,armed drone,Armed,2020,2021,2020-2025,3.0,7.2,True,
+SIPRI-010639,Italy,Turkmenistan,Falco,reconnaissance drone,Reconnaissance,2010,2011,2010-2014,3.0,0.6,False,EUR8.7 m deal; Falco-XN version
+SIPRI-010641,Israel,Turkmenistan,SkyStriker,loitering munition,Loitering munition,2020,2021,2020-2025,10.0,1.5,True,
+SIPRI-010660,China,Turkmenistan,WJ-600,(armed) reconnaissance drone,Reconnaissance,2015,2016,2015-2019,2.0,6.0,True,
+SIPRI-010681,China,Turkmenistan,CH-3,armed drone,Armed,2015,2016,2015-2019,2.0,4.8,True,
+SIPRI-010769,Portugal,Ukraine,AR-5,reconnaissance drone,Reconnaissance,2024,2024,2020-2025,3.5,0.35,True,Probably funded by aid from United Kingdom; incl from production line in United Kingdom
+SIPRI-010769,Portugal,Ukraine,AR-5,reconnaissance drone,Reconnaissance,2024,2025,2020-2025,3.5,0.35,True,Probably funded by aid from United Kingdom; incl from production line in United Kingdom
+SIPRI-010789,United States,Ukraine,Phoenix Ghost Dominator,one-way attack drone,One-way attack,2022,2023,2020-2025,130.0,7.8,True,
+SIPRI-010789,United States,Ukraine,Phoenix Ghost Dominator,one-way attack drone,One-way attack,2022,2024,2020-2025,130.0,7.8,True,
+SIPRI-010846,Turkiye,Ukraine,Bayraktar TB-2,armed drone,Armed,2018,2019,2015-2019,6.0,14.4,True,$69 m deal; Bayraktar TB2 version
+SIPRI-010846,Turkiye,Ukraine,Bayraktar TB-2,armed drone,Armed,2018,2021,2020-2025,6.0,14.4,True,$69 m deal; Bayraktar TB2 version
+SIPRI-010851,Turkiye,Ukraine,Bayraktar TB-2,armed drone,Armed,2020,2022,2020-2025,60.0,144.0,True,Bayraktar TB2 version; incl production under licence in Ukraine
+SIPRI-010944,United Kingdom,Ukraine,Banshee Jet-80,one-way attack drone,One-way attack,2023,2023,2020-2025,10.0,0.5,True,Aid after 2022 Russian invasion of Ukraine; designation uncertain (reported as '200+km long-range attack drones')
+SIPRI-010944,United Kingdom,Ukraine,Banshee Jet-80,one-way attack drone,One-way attack,2023,2024,2020-2025,10.0,0.5,True,Aid after 2022 Russian invasion of Ukraine; designation uncertain (reported as '200+km long-range attack drones')
+SIPRI-010955,Turkiye,Ukraine,Bayraktar TB-2,armed drone,Armed,2022,2022,2020-2025,7.0,16.8,True,Aid after 2022 Russian invasion of Ukraine; originally to be funded by Lithuanian; Polish and Ukrainian private aid but instead donated by producer
+SIPRI-010962,United States,Ukraine,Switchblade-600,loitering munition,Loitering munition,2022,2023,2020-2025,300.0,45.0,True,Aid after 2022 Russian invasion of Ukraine
+SIPRI-010962,United States,Ukraine,Switchblade-600,loitering munition,Loitering munition,2022,2024,2020-2025,300.0,45.0,True,Aid after 2022 Russian invasion of Ukraine
+SIPRI-010997,Turkiye,Ukraine,Yiha-3,loitering munition,Loitering munition,2023,2024,2020-2025,25.0,1.0,True,
+SIPRI-011006,Czechia,Ukraine,One 150,reconnaissance drone,Reconnaissance,2022,2022,2020-2025,6.0,1.2,False,Financed by aid from Luxemburg after 2022 Russian invasion of Ukraine
+SIPRI-011013,Poland,Ukraine,Warmate,one-way attack drone,One-way attack,2017,2018,2015-2019,100.0,1.0,True,
+SIPRI-011065,Germany,Ukraine,HX-2,loitering munition,Loitering munition,2025,2025,2020-2025,1000.0,60.0,True,Aid after 2022 Russian invasion of Ukraine
+SIPRI-011098,United States,Ukraine,Phoenix Ghost Atlas,one-way attack drone,One-way attack,2022,2023,2020-2025,1000.0,20.0,True,
+SIPRI-011098,United States,Ukraine,Phoenix Ghost Atlas,one-way attack drone,One-way attack,2022,2024,2020-2025,1000.0,20.0,True,
+SIPRI-011112,Poland,Ukraine,Warmate,one-way attack drone,One-way attack,2022,2022,2020-2025,300.0,3.0,True,Aid after 2022 Russian invasion of Ukraine; incl some financed by Lithuania
+SIPRI-011122,United States,Ukraine,Phoenix Ghost Dagger,one-way attack drone,One-way attack,2022,2022,2020-2025,1333.3333333333333,26.666666666666664,True,Aid after 2022 Russian invasion of Ukraine
+SIPRI-011122,United States,Ukraine,Phoenix Ghost Dagger,one-way attack drone,One-way attack,2022,2023,2020-2025,1333.3333333333333,26.666666666666664,True,Aid after 2022 Russian invasion of Ukraine
+SIPRI-011122,United States,Ukraine,Phoenix Ghost Dagger,one-way attack drone,One-way attack,2022,2024,2020-2025,1333.3333333333333,26.666666666666664,True,Aid after 2022 Russian invasion of Ukraine
+SIPRI-011185,United States,Ukraine,Phoenix Ghost Disruptor,one-way attack drone,One-way attack,2022,2023,2020-2025,130.0,7.8,True,
+SIPRI-011185,United States,Ukraine,Phoenix Ghost Disruptor,one-way attack drone,One-way attack,2022,2024,2020-2025,130.0,7.8,True,
+SIPRI-011204,Czechia,Ukraine,One 150,reconnaissance drone,Reconnaissance,2022,2023,2020-2025,9.0,1.8,False,Financed by aid from Germany after 2022 Russian invasion of Ukraine
+SIPRI-011204,Czechia,Ukraine,One 150,reconnaissance drone,Reconnaissance,2022,2024,2020-2025,9.0,1.8,False,Financed by aid from Germany after 2022 Russian invasion of Ukraine
+SIPRI-011227,Turkiye,Ukraine,Bayraktar TB-2,armed drone,Armed,2023,2023,2020-2025,1.0,2.4,False,Donated by producer
+SIPRI-011243,United States,Ukraine,Altius-600,loitering munition,Loitering munition,2025,2025,2020-2025,100.0,6.0,True,Part of $30 m deal; incl Altius-700 version; financed with UK aid; from UK production line
+SIPRI-011266,South Africa,United Arab Emirates,Seeker-400,(armed) reconnaissance drone,Reconnaissance,2018,2020,2020-2025,3.0,3.0,True,
+SIPRI-011266,South Africa,United Arab Emirates,Seeker-400,(armed) reconnaissance drone,Reconnaissance,2018,2021,2020-2025,3.0,3.0,True,
+SIPRI-011267,South Africa,United Arab Emirates,Seeker,reconnaissance drone,Reconnaissance,2017,2020,2020-2025,3.0,0.6,True,AED48 m/ZAR182 m ($13 m) deal; Seeker-200 version
+SIPRI-011291,Austria,United Arab Emirates,Camcopter S-100,reconnaissance drone,Reconnaissance,2006,2010,2010-2014,12.0,2.4000000000000004,True,Incl production of components and/or production under licence in United Arab Emirates; United Arab Emirates designation Al Saber
+SIPRI-011353,South Africa,United Arab Emirates,Seeker,reconnaissance drone,Reconnaissance,2009,2010,2010-2014,2.0,0.4,False,Seeker-2 version
+SIPRI-011381,Turkiye,United Arab Emirates,Akinci,armed drone,Armed,2023,2024,2020-2025,2.0,9.0,True,
+SIPRI-011402,China,United Arab Emirates,Wing Loong-1,armed drone,Armed,2011,2013,2010-2014,5.0,15.0,True,
+SIPRI-011402,China,United Arab Emirates,Wing Loong-1,armed drone,Armed,2011,2014,2010-2014,5.0,15.0,True,
+SIPRI-011402,China,United Arab Emirates,Wing Loong-1,armed drone,Armed,2011,2015,2015-2019,5.0,15.0,True,
+SIPRI-011402,China,United Arab Emirates,Wing Loong-1,armed drone,Armed,2011,2016,2015-2019,5.0,15.0,True,
+SIPRI-011402,China,United Arab Emirates,Wing Loong-1,armed drone,Armed,2011,2017,2015-2019,5.0,15.0,True,
+SIPRI-011425,United States,United Arab Emirates,RQ-1 Predator,reconnaissance drone,Reconnaissance,2014,2017,2015-2019,10.0,20.0,True,AED722 m ($200 m) deal; Predator XP (RQ-1E) version
+SIPRI-011464,China,United Arab Emirates,Wing Loong-2,armed drone,Armed,2017,2017,2015-2019,7.5,30.0,True,
+SIPRI-011464,China,United Arab Emirates,Wing Loong-2,armed drone,Armed,2017,2018,2015-2019,7.5,30.0,True,
+SIPRI-011472,Turkiye,United Arab Emirates,Bayraktar TB-2,armed drone,Armed,2022,2023,2020-2025,20.0,48.0,True,
+SIPRI-011533,United States,United Kingdom,MQ-9 Reaper,armed drone,Armed,2021,2023,2020-2025,1.0,7.5,True,$13 m deal
+SIPRI-011538,Austria,United Kingdom,Camcopter S-100,reconnaissance drone,Reconnaissance,2023,2024,2020-2025,1.0,0.2,False,GBP20 m ($24 m) 'Peregrine' programme; for use on Type-26 frigates;
+SIPRI-011565,United States,United Kingdom,MQ-9 Reaper,armed drone,Armed,2010,2014,2010-2014,5.0,37.5,False,For use in Afghanistan
+SIPRI-011625,United States,United Kingdom,MQ-9 Reaper,armed drone,Armed,2008,2010,2010-2014,1.0,7.5,False,For use in Afghanistan
+SIPRI-011631,Israel,United Kingdom,Hermes-450,reconnaissance drone,Reconnaissance,2005,2012,2010-2014,10.8,21.6,True,Part of GBP700 m-GBP1.1 b ($1.2-1.8 b) 'Watchkeeper' programme (incl GBP300m for producer of Hermes-450) most produced in UK; UK designation WK-450
+SIPRI-011631,Israel,United Kingdom,Hermes-450,reconnaissance drone,Reconnaissance,2005,2013,2010-2014,10.8,21.6,True,Part of GBP700 m-GBP1.1 b ($1.2-1.8 b) 'Watchkeeper' programme (incl GBP300m for producer of Hermes-450) most produced in UK; UK designation WK-450
+SIPRI-011631,Israel,United Kingdom,Hermes-450,reconnaissance drone,Reconnaissance,2005,2014,2010-2014,10.8,21.6,True,Part of GBP700 m-GBP1.1 b ($1.2-1.8 b) 'Watchkeeper' programme (incl GBP300m for producer of Hermes-450) most produced in UK; UK designation WK-450
+SIPRI-011631,Israel,United Kingdom,Hermes-450,reconnaissance drone,Reconnaissance,2005,2015,2015-2019,10.8,21.6,True,Part of GBP700 m-GBP1.1 b ($1.2-1.8 b) 'Watchkeeper' programme (incl GBP300m for producer of Hermes-450) most produced in UK; UK designation WK-450
+SIPRI-011631,Israel,United Kingdom,Hermes-450,reconnaissance drone,Reconnaissance,2005,2016,2015-2019,10.8,21.6,True,Part of GBP700 m-GBP1.1 b ($1.2-1.8 b) 'Watchkeeper' programme (incl GBP300m for producer of Hermes-450) most produced in UK; UK designation WK-450
+SIPRI-011633,Israel,United Kingdom,Hermes-450,reconnaissance drone,Reconnaissance,2012,2012,2010-2014,5.0,10.0,False,Part of 'Project Lydian'; for use in Afghanistan
+SIPRI-011655,United States,United Kingdom,Protector CPB,armed drone,Armed,2020,2022,2020-2025,4.0,30.0,True,GBP260 m ($305 m) deal (part ofGBP415 m ($607 m) 'Protector' programme); Certifiable Protector-B version; UK designation Protector RG-1
+SIPRI-011655,United States,United Kingdom,Protector CPB,armed drone,Armed,2020,2023,2020-2025,4.0,30.0,True,GBP260 m ($305 m) deal (part ofGBP415 m ($607 m) 'Protector' programme); Certifiable Protector-B version; UK designation Protector RG-1
+SIPRI-011655,United States,United Kingdom,Protector CPB,armed drone,Armed,2020,2024,2020-2025,4.0,30.0,True,GBP260 m ($305 m) deal (part ofGBP415 m ($607 m) 'Protector' programme); Certifiable Protector-B version; UK designation Protector RG-1
+SIPRI-011655,United States,United Kingdom,Protector CPB,armed drone,Armed,2020,2025,2020-2025,4.0,30.0,True,GBP260 m ($305 m) deal (part ofGBP415 m ($607 m) 'Protector' programme); Certifiable Protector-B version; UK designation Protector RG-1
+SIPRI-011713,Italy,United Nations**,Falco,reconnaissance drone,Reconnaissance,2013,2013,2010-2014,3.0,0.6,True,EUR10 m 3-year lease; for use with UN peacekeeping forces in DRC
+SIPRI-011716,Israel,United Nations**,Hermes-900,reconnaissance drone,Reconnaissance,2015,2016,2015-2019,3.0,9.0,False,3-year lease; for use with UN peacekeeping forces in Mali
+SIPRI-011803,Austria,United States,Camcopter S-100,reconnaissance drone,Reconnaissance,2010,2010,2010-2014,5.0,1.0,True,Ordered for evaluation in 'Yellow Jacket' programme
+SIPRI-011803,Austria,United States,Camcopter S-100,reconnaissance drone,Reconnaissance,2010,2011,2010-2014,5.0,1.0,True,Ordered for evaluation in 'Yellow Jacket' programme
+SIPRI-011896,Poland,unknown recipient(s),Warmate,one-way attack drone,One-way attack,2016,2017,2015-2019,50.0,0.5,True,Recipient is NATO member state
+SIPRI-011909,South Africa,unknown recipient(s),Seeker,reconnaissance drone,Reconnaissance,2009,2011,2010-2014,5.0,1.0,True,
+SIPRI-011921,Italy,unknown recipient(s),Falco,reconnaissance drone,Reconnaissance,2017,2018,2015-2019,2.0,0.4,True,Recipient is Middle Eastern country; Falco EVO version
+SIPRI-011922,Italy,unknown recipient(s),Falco,reconnaissance drone,Reconnaissance,2016,2017,2015-2019,1.0,0.2,True,Recipient is Middle Eastern country; Falco EVO version
+SIPRI-011923,Poland,unknown recipient(s),Warmate,one-way attack drone,One-way attack,2016,2018,2015-2019,100.0,1.0,True,Recipient is Middle Eastern or Asian country
+SIPRI-011941,Czechia,unknown recipient(s),One 150,reconnaissance drone,Reconnaissance,2022,2023,2020-2025,8.0,1.6,True,EUR6.8 m deal; recipient is non-European state; option on 16 more
+SIPRI-011943,Israel,unknown recipient(s),Hermes-900,reconnaissance drone,Reconnaissance,2015,2016,2015-2019,2.0,6.0,True,Part of $70 m deal; recipient is Latin America country
+SIPRI-011947,Poland,unknown recipient(s),Warmate,one-way attack drone,One-way attack,2017,2018,2015-2019,100.0,1.0,True,Recipient is Middle Eastern country
+SIPRI-012011,China,Uzbekistan,Wing Loong-1,armed drone,Armed,2013,2014,2010-2014,5.0,15.0,True,
+SIPRI-012012,Turkiye,Uzbekistan,Bayraktar TB-2,armed drone,Armed,2022,2023,2020-2025,4.0,9.6,True,
+SIPRI-012122,Israel,Viet Nam,Heron,reconnaissance drone,Reconnaissance,2018,2021,2020-2025,3.0,9.0,True,$120-160 m deal; incl for maritime patrol; delivery delayed from 2020 to 2021 due to the COVID-19 pandemic
+SIPRI-012292,Israel,Zambia,Hermes-450,reconnaissance drone,Reconnaissance,2016,2017,2015-2019,3.0,6.0,True,

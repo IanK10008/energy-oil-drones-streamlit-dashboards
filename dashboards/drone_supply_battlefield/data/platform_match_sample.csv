@@ -1,0 +1,4 @@
+platform,supplier,recipient,sipri_designation,oryx_system,loss_side,first_delivery_year,last_delivery_year,delivered_units,delivered_units_2022_2025,delivered_tiv,delivery_uncertain,documented_lost,match_basis
+Bayraktar TB2,Turkiye,Ukraine,Bayraktar TB-2,Bayraktar TB2,Ukraine,2019,2023,80.0,68.0,192.0,True,26,"Same designation in both sources (SIPRI writes TB-2, Oryx TB2)"
+Mohajer-6,Iran,Russia,Mohajer-6,Mohajer-6,Russia,2022,2022,20.0,20.0,3.0,True,3,Same designation in both sources
+Searcher-2 / Forpost,Israel,Russia,Searcher,Forpost-RU,Russia,2013,2014,10.0,0.0,3.0,True,1,"SIPRI comment on this deal: Searcher-2 version, assembled/produced in Russia, Russian designation Forpost"

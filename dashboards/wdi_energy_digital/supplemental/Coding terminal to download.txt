@@ -1,0 +1,16 @@
+do {
+    curl.exe -L -C - --http1.1 --retry 20 --retry-all-errors --retry-delay 5 -o "$HOME\Downloads\WDI_CSV.zip" "https://databank.worldbank.org/data/download/WDI_CSV.zip"
+    if ($LASTEXITCODE -ne 0) { Write-Host "Connection dropped, resuming in 5 seconds..."; Start-Sleep 5 }
+} while ($LASTEXITCODE -ne 0)
+
+Write-Host "Download complete!"
+
+#Checking if zip
+Add-Type -AssemblyName System.IO.Compression.FileSystem
+$zip = [System.IO.Compression.ZipFile]::OpenRead("$HOME\Downloads\WDI_CSV.zip")
+$zip.Entries | Select-Object Name, @{n='MB';e={[math]::Round($_.Length/1MB,1)}}
+$zip.Dispose()
+
+
+
+#the datasets are downloaded from Sept 29 

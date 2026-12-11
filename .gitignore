@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv*/
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+.DS_Store
+# Course checker reports and local data that must stay off the repository
+grading-report.*
+**/data/raw/
+eia_api_key.txt
+Assignment stuff/

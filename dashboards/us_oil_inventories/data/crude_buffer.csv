@@ -1,0 +1,809 @@
+date,year,series_id,stock_type,stock_mbbl,period
+2019-01-04,2019,WCESTUS1,Commercial crude oil,439.738,Before COVID-19
+2019-01-04,2019,WCSSTUS1,Strategic Petroleum Reserve,649.139,Before COVID-19
+2019-01-11,2019,WCESTUS1,Commercial crude oil,437.055,Before COVID-19
+2019-01-11,2019,WCSSTUS1,Strategic Petroleum Reserve,649.139,Before COVID-19
+2019-01-18,2019,WCESTUS1,Commercial crude oil,445.025,Before COVID-19
+2019-01-18,2019,WCSSTUS1,Strategic Petroleum Reserve,649.139,Before COVID-19
+2019-01-25,2019,WCESTUS1,Commercial crude oil,445.944,Before COVID-19
+2019-01-25,2019,WCSSTUS1,Strategic Petroleum Reserve,649.139,Before COVID-19
+2019-02-01,2019,WCESTUS1,Commercial crude oil,447.207,Before COVID-19
+2019-02-01,2019,WCSSTUS1,Strategic Petroleum Reserve,649.139,Before COVID-19
+2019-02-08,2019,WCESTUS1,Commercial crude oil,450.84,Before COVID-19
+2019-02-08,2019,WCSSTUS1,Strategic Petroleum Reserve,649.139,Before COVID-19
+2019-02-15,2019,WCESTUS1,Commercial crude oil,454.512,Before COVID-19
+2019-02-15,2019,WCSSTUS1,Strategic Petroleum Reserve,649.139,Before COVID-19
+2019-02-22,2019,WCESTUS1,Commercial crude oil,445.865,Before COVID-19
+2019-02-22,2019,WCSSTUS1,Strategic Petroleum Reserve,649.139,Before COVID-19
+2019-03-01,2019,WCESTUS1,Commercial crude oil,452.934,Before COVID-19
+2019-03-01,2019,WCSSTUS1,Strategic Petroleum Reserve,649.126,Before COVID-19
+2019-03-08,2019,WCESTUS1,Commercial crude oil,449.072,Before COVID-19
+2019-03-08,2019,WCSSTUS1,Strategic Petroleum Reserve,649.126,Before COVID-19
+2019-03-15,2019,WCESTUS1,Commercial crude oil,439.483,Before COVID-19
+2019-03-15,2019,WCSSTUS1,Strategic Petroleum Reserve,649.126,Before COVID-19
+2019-03-22,2019,WCESTUS1,Commercial crude oil,442.283,Before COVID-19
+2019-03-22,2019,WCSSTUS1,Strategic Petroleum Reserve,649.126,Before COVID-19
+2019-03-29,2019,WCESTUS1,Commercial crude oil,449.521,Before COVID-19
+2019-03-29,2019,WCSSTUS1,Strategic Petroleum Reserve,649.126,Before COVID-19
+2019-04-05,2019,WCESTUS1,Commercial crude oil,456.55,Before COVID-19
+2019-04-05,2019,WCSSTUS1,Strategic Petroleum Reserve,649.126,Before COVID-19
+2019-04-12,2019,WCESTUS1,Commercial crude oil,455.154,Before COVID-19
+2019-04-12,2019,WCSSTUS1,Strategic Petroleum Reserve,649.126,Before COVID-19
+2019-04-19,2019,WCESTUS1,Commercial crude oil,460.633,Before COVID-19
+2019-04-19,2019,WCSSTUS1,Strategic Petroleum Reserve,649.126,Before COVID-19
+2019-04-26,2019,WCESTUS1,Commercial crude oil,470.567,Before COVID-19
+2019-04-26,2019,WCSSTUS1,Strategic Petroleum Reserve,648.587,Before COVID-19
+2019-05-03,2019,WCESTUS1,Commercial crude oil,466.604,Before COVID-19
+2019-05-03,2019,WCSSTUS1,Strategic Petroleum Reserve,647.717,Before COVID-19
+2019-05-10,2019,WCESTUS1,Commercial crude oil,472.035,Before COVID-19
+2019-05-10,2019,WCSSTUS1,Strategic Petroleum Reserve,645.953,Before COVID-19
+2019-05-17,2019,WCESTUS1,Commercial crude oil,476.775,Before COVID-19
+2019-05-17,2019,WCSSTUS1,Strategic Petroleum Reserve,644.818,Before COVID-19
+2019-05-24,2019,WCESTUS1,Commercial crude oil,476.493,Before COVID-19
+2019-05-24,2019,WCSSTUS1,Strategic Petroleum Reserve,644.818,Before COVID-19
+2019-05-31,2019,WCESTUS1,Commercial crude oil,483.264,Before COVID-19
+2019-05-31,2019,WCSSTUS1,Strategic Petroleum Reserve,644.818,Before COVID-19
+2019-06-07,2019,WCESTUS1,Commercial crude oil,485.47,Before COVID-19
+2019-06-07,2019,WCSSTUS1,Strategic Petroleum Reserve,644.818,Before COVID-19
+2019-06-14,2019,WCESTUS1,Commercial crude oil,482.364,Before COVID-19
+2019-06-14,2019,WCSSTUS1,Strategic Petroleum Reserve,644.818,Before COVID-19
+2019-06-21,2019,WCESTUS1,Commercial crude oil,469.576,Before COVID-19
+2019-06-21,2019,WCSSTUS1,Strategic Petroleum Reserve,644.818,Before COVID-19
+2019-06-28,2019,WCESTUS1,Commercial crude oil,468.491,Before COVID-19
+2019-06-28,2019,WCSSTUS1,Strategic Petroleum Reserve,644.818,Before COVID-19
+2019-07-05,2019,WCESTUS1,Commercial crude oil,458.992,Before COVID-19
+2019-07-05,2019,WCSSTUS1,Strategic Petroleum Reserve,644.818,Before COVID-19
+2019-07-12,2019,WCESTUS1,Commercial crude oil,455.876,Before COVID-19
+2019-07-12,2019,WCSSTUS1,Strategic Petroleum Reserve,644.818,Before COVID-19
+2019-07-19,2019,WCESTUS1,Commercial crude oil,445.041,Before COVID-19
+2019-07-19,2019,WCSSTUS1,Strategic Petroleum Reserve,644.818,Before COVID-19
+2019-07-26,2019,WCESTUS1,Commercial crude oil,436.545,Before COVID-19
+2019-07-26,2019,WCSSTUS1,Strategic Petroleum Reserve,644.818,Before COVID-19
+2019-08-02,2019,WCESTUS1,Commercial crude oil,438.93,Before COVID-19
+2019-08-02,2019,WCSSTUS1,Strategic Petroleum Reserve,644.818,Before COVID-19
+2019-08-09,2019,WCESTUS1,Commercial crude oil,440.51,Before COVID-19
+2019-08-09,2019,WCSSTUS1,Strategic Petroleum Reserve,644.818,Before COVID-19
+2019-08-16,2019,WCESTUS1,Commercial crude oil,437.778,Before COVID-19
+2019-08-16,2019,WCSSTUS1,Strategic Petroleum Reserve,644.818,Before COVID-19
+2019-08-23,2019,WCESTUS1,Commercial crude oil,427.751,Before COVID-19
+2019-08-23,2019,WCSSTUS1,Strategic Petroleum Reserve,644.818,Before COVID-19
+2019-08-30,2019,WCESTUS1,Commercial crude oil,422.98,Before COVID-19
+2019-08-30,2019,WCSSTUS1,Strategic Petroleum Reserve,644.818,Before COVID-19
+2019-09-06,2019,WCESTUS1,Commercial crude oil,416.068,Before COVID-19
+2019-09-06,2019,WCSSTUS1,Strategic Petroleum Reserve,644.818,Before COVID-19
+2019-09-13,2019,WCESTUS1,Commercial crude oil,417.126,Before COVID-19
+2019-09-13,2019,WCSSTUS1,Strategic Petroleum Reserve,644.818,Before COVID-19
+2019-09-20,2019,WCESTUS1,Commercial crude oil,419.538,Before COVID-19
+2019-09-20,2019,WCSSTUS1,Strategic Petroleum Reserve,644.818,Before COVID-19
+2019-09-27,2019,WCESTUS1,Commercial crude oil,422.642,Before COVID-19
+2019-09-27,2019,WCSSTUS1,Strategic Petroleum Reserve,644.818,Before COVID-19
+2019-10-04,2019,WCESTUS1,Commercial crude oil,425.569,Before COVID-19
+2019-10-04,2019,WCSSTUS1,Strategic Petroleum Reserve,644.618,Before COVID-19
+2019-10-11,2019,WCESTUS1,Commercial crude oil,434.85,Before COVID-19
+2019-10-11,2019,WCSSTUS1,Strategic Petroleum Reserve,643.349,Before COVID-19
+2019-10-18,2019,WCESTUS1,Commercial crude oil,433.151,Before COVID-19
+2019-10-18,2019,WCSSTUS1,Strategic Petroleum Reserve,642.35,Before COVID-19
+2019-10-25,2019,WCESTUS1,Commercial crude oil,438.853,Before COVID-19
+2019-10-25,2019,WCSSTUS1,Strategic Petroleum Reserve,641.652,Before COVID-19
+2019-11-01,2019,WCESTUS1,Commercial crude oil,446.782,Before COVID-19
+2019-11-01,2019,WCSSTUS1,Strategic Petroleum Reserve,640.952,Before COVID-19
+2019-11-08,2019,WCESTUS1,Commercial crude oil,449.001,Before COVID-19
+2019-11-08,2019,WCSSTUS1,Strategic Petroleum Reserve,639.509,Before COVID-19
+2019-11-15,2019,WCESTUS1,Commercial crude oil,450.38,Before COVID-19
+2019-11-15,2019,WCSSTUS1,Strategic Petroleum Reserve,637.537,Before COVID-19
+2019-11-22,2019,WCESTUS1,Commercial crude oil,451.952,Before COVID-19
+2019-11-22,2019,WCSSTUS1,Strategic Petroleum Reserve,636.17,Before COVID-19
+2019-11-29,2019,WCESTUS1,Commercial crude oil,447.096,Before COVID-19
+2019-11-29,2019,WCSSTUS1,Strategic Petroleum Reserve,635.166,Before COVID-19
+2019-12-06,2019,WCESTUS1,Commercial crude oil,447.918,Before COVID-19
+2019-12-06,2019,WCSSTUS1,Strategic Petroleum Reserve,634.968,Before COVID-19
+2019-12-13,2019,WCESTUS1,Commercial crude oil,446.833,Before COVID-19
+2019-12-13,2019,WCSSTUS1,Strategic Petroleum Reserve,634.967,Before COVID-19
+2019-12-20,2019,WCESTUS1,Commercial crude oil,441.359,Before COVID-19
+2019-12-20,2019,WCSSTUS1,Strategic Petroleum Reserve,634.967,Before COVID-19
+2019-12-27,2019,WCESTUS1,Commercial crude oil,429.896,Before COVID-19
+2019-12-27,2019,WCSSTUS1,Strategic Petroleum Reserve,634.967,Before COVID-19
+2020-01-03,2020,WCESTUS1,Commercial crude oil,431.06,Before COVID-19
+2020-01-03,2020,WCSSTUS1,Strategic Petroleum Reserve,634.967,Before COVID-19
+2020-01-10,2020,WCESTUS1,Commercial crude oil,428.511,Before COVID-19
+2020-01-10,2020,WCSSTUS1,Strategic Petroleum Reserve,634.967,Before COVID-19
+2020-01-17,2020,WCESTUS1,Commercial crude oil,428.106,Before COVID-19
+2020-01-17,2020,WCSSTUS1,Strategic Petroleum Reserve,634.967,Before COVID-19
+2020-01-24,2020,WCESTUS1,Commercial crude oil,431.654,Before COVID-19
+2020-01-24,2020,WCSSTUS1,Strategic Petroleum Reserve,634.967,Before COVID-19
+2020-01-31,2020,WCESTUS1,Commercial crude oil,435.009,Before COVID-19
+2020-01-31,2020,WCSSTUS1,Strategic Petroleum Reserve,634.967,Before COVID-19
+2020-02-07,2020,WCESTUS1,Commercial crude oil,442.468,Before COVID-19
+2020-02-07,2020,WCSSTUS1,Strategic Petroleum Reserve,634.967,Before COVID-19
+2020-02-14,2020,WCESTUS1,Commercial crude oil,442.883,Before COVID-19
+2020-02-14,2020,WCSSTUS1,Strategic Petroleum Reserve,634.967,Before COVID-19
+2020-02-21,2020,WCESTUS1,Commercial crude oil,443.335,Before COVID-19
+2020-02-21,2020,WCSSTUS1,Strategic Petroleum Reserve,634.967,Before COVID-19
+2020-02-28,2020,WCESTUS1,Commercial crude oil,444.119,Before COVID-19
+2020-02-28,2020,WCSSTUS1,Strategic Petroleum Reserve,634.967,Before COVID-19
+2020-03-06,2020,WCESTUS1,Commercial crude oil,451.783,Before COVID-19
+2020-03-06,2020,WCSSTUS1,Strategic Petroleum Reserve,634.967,Before COVID-19
+2020-03-13,2020,WCESTUS1,Commercial crude oil,453.737,COVID-19
+2020-03-13,2020,WCSSTUS1,Strategic Petroleum Reserve,634.967,COVID-19
+2020-03-20,2020,WCESTUS1,Commercial crude oil,455.36,COVID-19
+2020-03-20,2020,WCSSTUS1,Strategic Petroleum Reserve,634.967,COVID-19
+2020-03-27,2020,WCESTUS1,Commercial crude oil,469.193,COVID-19
+2020-03-27,2020,WCSSTUS1,Strategic Petroleum Reserve,634.967,COVID-19
+2020-04-03,2020,WCESTUS1,Commercial crude oil,484.37,COVID-19
+2020-04-03,2020,WCSSTUS1,Strategic Petroleum Reserve,634.967,COVID-19
+2020-04-10,2020,WCESTUS1,Commercial crude oil,503.618,COVID-19
+2020-04-10,2020,WCSSTUS1,Strategic Petroleum Reserve,634.967,COVID-19
+2020-04-17,2020,WCESTUS1,Commercial crude oil,518.64,COVID-19
+2020-04-17,2020,WCSSTUS1,Strategic Petroleum Reserve,634.967,COVID-19
+2020-04-24,2020,WCESTUS1,Commercial crude oil,527.631,COVID-19
+2020-04-24,2020,WCSSTUS1,Strategic Petroleum Reserve,636.117,COVID-19
+2020-05-01,2020,WCESTUS1,Commercial crude oil,532.221,COVID-19
+2020-05-01,2020,WCSSTUS1,Strategic Petroleum Reserve,637.833,COVID-19
+2020-05-08,2020,WCESTUS1,Commercial crude oil,531.476,COVID-19
+2020-05-08,2020,WCSSTUS1,Strategic Petroleum Reserve,639.766,COVID-19
+2020-05-15,2020,WCESTUS1,Commercial crude oil,526.494,COVID-19
+2020-05-15,2020,WCSSTUS1,Strategic Petroleum Reserve,641.648,COVID-19
+2020-05-22,2020,WCESTUS1,Commercial crude oil,534.422,COVID-19
+2020-05-22,2020,WCSSTUS1,Strategic Petroleum Reserve,643.759,COVID-19
+2020-05-29,2020,WCESTUS1,Commercial crude oil,532.345,COVID-19
+2020-05-29,2020,WCSSTUS1,Strategic Petroleum Reserve,647.779,COVID-19
+2020-06-05,2020,WCESTUS1,Commercial crude oil,538.065,COVID-19
+2020-06-05,2020,WCSSTUS1,Strategic Petroleum Reserve,649.999,COVID-19
+2020-06-12,2020,WCESTUS1,Commercial crude oil,539.28,COVID-19
+2020-06-12,2020,WCSSTUS1,Strategic Petroleum Reserve,651.73,COVID-19
+2020-06-19,2020,WCESTUS1,Commercial crude oil,540.722,COVID-19
+2020-06-19,2020,WCSSTUS1,Strategic Petroleum Reserve,653.721,COVID-19
+2020-06-26,2020,WCESTUS1,Commercial crude oil,533.527,COVID-19
+2020-06-26,2020,WCSSTUS1,Strategic Petroleum Reserve,655.413,COVID-19
+2020-07-03,2020,WCESTUS1,Commercial crude oil,539.181,COVID-19
+2020-07-03,2020,WCSSTUS1,Strategic Petroleum Reserve,656.023,COVID-19
+2020-07-10,2020,WCESTUS1,Commercial crude oil,531.688,COVID-19
+2020-07-10,2020,WCSSTUS1,Strategic Petroleum Reserve,656.149,COVID-19
+2020-07-17,2020,WCESTUS1,Commercial crude oil,536.58,COVID-19
+2020-07-17,2020,WCSSTUS1,Strategic Petroleum Reserve,656.147,COVID-19
+2020-07-24,2020,WCESTUS1,Commercial crude oil,525.969,COVID-19
+2020-07-24,2020,WCSSTUS1,Strategic Petroleum Reserve,656.147,COVID-19
+2020-07-31,2020,WCESTUS1,Commercial crude oil,518.596,COVID-19
+2020-07-31,2020,WCSSTUS1,Strategic Petroleum Reserve,656.141,COVID-19
+2020-08-07,2020,WCESTUS1,Commercial crude oil,514.084,COVID-19
+2020-08-07,2020,WCSSTUS1,Strategic Petroleum Reserve,653.899,COVID-19
+2020-08-14,2020,WCESTUS1,Commercial crude oil,512.452,COVID-19
+2020-08-14,2020,WCSSTUS1,Strategic Petroleum Reserve,651.228,COVID-19
+2020-08-21,2020,WCESTUS1,Commercial crude oil,507.763,COVID-19
+2020-08-21,2020,WCSSTUS1,Strategic Petroleum Reserve,649.465,COVID-19
+2020-08-28,2020,WCESTUS1,Commercial crude oil,498.401,COVID-19
+2020-08-28,2020,WCSSTUS1,Strategic Petroleum Reserve,648.165,COVID-19
+2020-09-04,2020,WCESTUS1,Commercial crude oil,500.434,COVID-19
+2020-09-04,2020,WCSSTUS1,Strategic Petroleum Reserve,647.86,COVID-19
+2020-09-11,2020,WCESTUS1,Commercial crude oil,496.045,COVID-19
+2020-09-11,2020,WCSSTUS1,Strategic Petroleum Reserve,645.733,COVID-19
+2020-09-18,2020,WCESTUS1,Commercial crude oil,494.406,COVID-19
+2020-09-18,2020,WCSSTUS1,Strategic Petroleum Reserve,644.952,COVID-19
+2020-09-25,2020,WCESTUS1,Commercial crude oil,492.426,COVID-19
+2020-09-25,2020,WCSSTUS1,Strategic Petroleum Reserve,643.151,COVID-19
+2020-10-02,2020,WCESTUS1,Commercial crude oil,492.927,COVID-19
+2020-10-02,2020,WCSSTUS1,Strategic Petroleum Reserve,642.006,COVID-19
+2020-10-09,2020,WCESTUS1,Commercial crude oil,489.109,COVID-19
+2020-10-09,2020,WCSSTUS1,Strategic Petroleum Reserve,640.847,COVID-19
+2020-10-16,2020,WCESTUS1,Commercial crude oil,488.107,COVID-19
+2020-10-16,2020,WCSSTUS1,Strategic Petroleum Reserve,640.081,COVID-19
+2020-10-23,2020,WCESTUS1,Commercial crude oil,492.427,COVID-19
+2020-10-23,2020,WCSSTUS1,Strategic Petroleum Reserve,639.423,COVID-19
+2020-10-30,2020,WCESTUS1,Commercial crude oil,484.429,COVID-19
+2020-10-30,2020,WCSSTUS1,Strategic Petroleum Reserve,639.27,COVID-19
+2020-11-06,2020,WCESTUS1,Commercial crude oil,488.706,COVID-19
+2020-11-06,2020,WCSSTUS1,Strategic Petroleum Reserve,638.706,COVID-19
+2020-11-13,2020,WCESTUS1,Commercial crude oil,489.475,COVID-19
+2020-11-13,2020,WCSSTUS1,Strategic Petroleum Reserve,638.301,COVID-19
+2020-11-20,2020,WCESTUS1,Commercial crude oil,488.721,COVID-19
+2020-11-20,2020,WCSSTUS1,Strategic Petroleum Reserve,638.19,COVID-19
+2020-11-27,2020,WCESTUS1,Commercial crude oil,488.042,COVID-19
+2020-11-27,2020,WCSSTUS1,Strategic Petroleum Reserve,638.19,COVID-19
+2020-12-04,2020,WCESTUS1,Commercial crude oil,503.231,COVID-19
+2020-12-04,2020,WCSSTUS1,Strategic Petroleum Reserve,638.085,COVID-19
+2020-12-11,2020,WCESTUS1,Commercial crude oil,500.096,COVID-19
+2020-12-11,2020,WCSSTUS1,Strategic Petroleum Reserve,638.086,COVID-19
+2020-12-18,2020,WCESTUS1,Commercial crude oil,499.534,COVID-19
+2020-12-18,2020,WCSSTUS1,Strategic Petroleum Reserve,638.085,COVID-19
+2020-12-25,2020,WCESTUS1,Commercial crude oil,493.469,COVID-19
+2020-12-25,2020,WCSSTUS1,Strategic Petroleum Reserve,638.085,COVID-19
+2021-01-01,2021,WCESTUS1,Commercial crude oil,485.459,COVID-19
+2021-01-01,2021,WCSSTUS1,Strategic Petroleum Reserve,638.085,COVID-19
+2021-01-08,2021,WCESTUS1,Commercial crude oil,482.211,COVID-19
+2021-01-08,2021,WCSSTUS1,Strategic Petroleum Reserve,638.085,COVID-19
+2021-01-15,2021,WCESTUS1,Commercial crude oil,486.563,COVID-19
+2021-01-15,2021,WCSSTUS1,Strategic Petroleum Reserve,638.085,COVID-19
+2021-01-22,2021,WCESTUS1,Commercial crude oil,476.653,COVID-19
+2021-01-22,2021,WCSSTUS1,Strategic Petroleum Reserve,638.086,COVID-19
+2021-01-29,2021,WCESTUS1,Commercial crude oil,475.659,COVID-19
+2021-01-29,2021,WCSSTUS1,Strategic Petroleum Reserve,638.086,COVID-19
+2021-02-05,2021,WCESTUS1,Commercial crude oil,469.014,COVID-19
+2021-02-05,2021,WCSSTUS1,Strategic Petroleum Reserve,637.921,COVID-19
+2021-02-12,2021,WCESTUS1,Commercial crude oil,461.757,COVID-19
+2021-02-12,2021,WCSSTUS1,Strategic Petroleum Reserve,637.773,COVID-19
+2021-02-19,2021,WCESTUS1,Commercial crude oil,463.042,COVID-19
+2021-02-19,2021,WCSSTUS1,Strategic Petroleum Reserve,637.773,COVID-19
+2021-02-26,2021,WCESTUS1,Commercial crude oil,484.605,COVID-19
+2021-02-26,2021,WCSSTUS1,Strategic Petroleum Reserve,637.773,COVID-19
+2021-03-05,2021,WCESTUS1,Commercial crude oil,498.403,COVID-19
+2021-03-05,2021,WCSSTUS1,Strategic Petroleum Reserve,637.773,COVID-19
+2021-03-12,2021,WCESTUS1,Commercial crude oil,500.799,COVID-19
+2021-03-12,2021,WCSSTUS1,Strategic Petroleum Reserve,637.773,COVID-19
+2021-03-19,2021,WCESTUS1,Commercial crude oil,502.711,COVID-19
+2021-03-19,2021,WCSSTUS1,Strategic Petroleum Reserve,637.773,COVID-19
+2021-03-26,2021,WCESTUS1,Commercial crude oil,501.835,COVID-19
+2021-03-26,2021,WCSSTUS1,Strategic Petroleum Reserve,637.773,COVID-19
+2021-04-02,2021,WCESTUS1,Commercial crude oil,498.313,COVID-19
+2021-04-02,2021,WCSSTUS1,Strategic Petroleum Reserve,637.773,COVID-19
+2021-04-09,2021,WCESTUS1,Commercial crude oil,492.423,COVID-19
+2021-04-09,2021,WCSSTUS1,Strategic Petroleum Reserve,636.667,COVID-19
+2021-04-16,2021,WCESTUS1,Commercial crude oil,493.017,COVID-19
+2021-04-16,2021,WCSSTUS1,Strategic Petroleum Reserve,635.924,COVID-19
+2021-04-23,2021,WCESTUS1,Commercial crude oil,493.107,COVID-19
+2021-04-23,2021,WCSSTUS1,Strategic Petroleum Reserve,634.475,COVID-19
+2021-04-30,2021,WCESTUS1,Commercial crude oil,485.117,COVID-19
+2021-04-30,2021,WCSSTUS1,Strategic Petroleum Reserve,633.427,COVID-19
+2021-05-07,2021,WCESTUS1,Commercial crude oil,484.691,COVID-19
+2021-05-07,2021,WCSSTUS1,Strategic Petroleum Reserve,632.028,COVID-19
+2021-05-14,2021,WCESTUS1,Commercial crude oil,486.011,COVID-19
+2021-05-14,2021,WCSSTUS1,Strategic Petroleum Reserve,630.127,COVID-19
+2021-05-21,2021,WCESTUS1,Commercial crude oil,484.349,COVID-19
+2021-05-21,2021,WCSSTUS1,Strategic Petroleum Reserve,628.481,COVID-19
+2021-05-28,2021,WCESTUS1,Commercial crude oil,479.27,COVID-19
+2021-05-28,2021,WCSSTUS1,Strategic Petroleum Reserve,627.833,COVID-19
+2021-06-04,2021,WCESTUS1,Commercial crude oil,474.029,COVID-19
+2021-06-04,2021,WCSSTUS1,Strategic Petroleum Reserve,626.484,COVID-19
+2021-06-11,2021,WCESTUS1,Commercial crude oil,466.674,COVID-19
+2021-06-11,2021,WCSSTUS1,Strategic Petroleum Reserve,625.593,COVID-19
+2021-06-18,2021,WCESTUS1,Commercial crude oil,459.06,COVID-19
+2021-06-18,2021,WCSSTUS1,Strategic Petroleum Reserve,623.888,COVID-19
+2021-06-25,2021,WCESTUS1,Commercial crude oil,452.342,COVID-19
+2021-06-25,2021,WCSSTUS1,Strategic Petroleum Reserve,622.487,COVID-19
+2021-07-02,2021,WCESTUS1,Commercial crude oil,445.476,COVID-19
+2021-07-02,2021,WCSSTUS1,Strategic Petroleum Reserve,621.304,COVID-19
+2021-07-09,2021,WCESTUS1,Commercial crude oil,437.58,COVID-19
+2021-07-09,2021,WCSSTUS1,Strategic Petroleum Reserve,621.304,COVID-19
+2021-07-16,2021,WCESTUS1,Commercial crude oil,439.687,COVID-19
+2021-07-16,2021,WCSSTUS1,Strategic Petroleum Reserve,621.304,COVID-19
+2021-07-23,2021,WCESTUS1,Commercial crude oil,435.598,COVID-19
+2021-07-23,2021,WCSSTUS1,Strategic Petroleum Reserve,621.304,COVID-19
+2021-07-30,2021,WCESTUS1,Commercial crude oil,439.225,COVID-19
+2021-07-30,2021,WCSSTUS1,Strategic Petroleum Reserve,621.304,COVID-19
+2021-08-06,2021,WCESTUS1,Commercial crude oil,438.777,COVID-19
+2021-08-06,2021,WCSSTUS1,Strategic Petroleum Reserve,621.304,COVID-19
+2021-08-13,2021,WCESTUS1,Commercial crude oil,435.544,COVID-19
+2021-08-13,2021,WCSSTUS1,Strategic Petroleum Reserve,621.302,COVID-19
+2021-08-20,2021,WCESTUS1,Commercial crude oil,432.564,COVID-19
+2021-08-20,2021,WCSSTUS1,Strategic Petroleum Reserve,621.302,COVID-19
+2021-08-27,2021,WCESTUS1,Commercial crude oil,425.395,COVID-19
+2021-08-27,2021,WCSSTUS1,Strategic Petroleum Reserve,621.302,COVID-19
+2021-09-03,2021,WCESTUS1,Commercial crude oil,423.867,COVID-19
+2021-09-03,2021,WCSSTUS1,Strategic Petroleum Reserve,621.302,COVID-19
+2021-09-10,2021,WCESTUS1,Commercial crude oil,417.445,COVID-19
+2021-09-10,2021,WCSSTUS1,Strategic Petroleum Reserve,620.773,COVID-19
+2021-09-17,2021,WCESTUS1,Commercial crude oil,413.964,COVID-19
+2021-09-17,2021,WCSSTUS1,Strategic Petroleum Reserve,619.569,COVID-19
+2021-09-24,2021,WCESTUS1,Commercial crude oil,418.542,COVID-19
+2021-09-24,2021,WCSSTUS1,Strategic Petroleum Reserve,618.689,COVID-19
+2021-10-01,2021,WCESTUS1,Commercial crude oil,420.887,COVID-19
+2021-10-01,2021,WCSSTUS1,Strategic Petroleum Reserve,617.77,COVID-19
+2021-10-08,2021,WCESTUS1,Commercial crude oil,426.975,COVID-19
+2021-10-08,2021,WCSSTUS1,Strategic Petroleum Reserve,616.97,COVID-19
+2021-10-15,2021,WCESTUS1,Commercial crude oil,426.544,COVID-19
+2021-10-15,2021,WCSSTUS1,Strategic Petroleum Reserve,615.276,COVID-19
+2021-10-22,2021,WCESTUS1,Commercial crude oil,430.812,COVID-19
+2021-10-22,2021,WCSSTUS1,Strategic Petroleum Reserve,614.186,COVID-19
+2021-10-29,2021,WCESTUS1,Commercial crude oil,434.102,COVID-19
+2021-10-29,2021,WCSSTUS1,Strategic Petroleum Reserve,612.541,COVID-19
+2021-11-05,2021,WCESTUS1,Commercial crude oil,435.104,COVID-19
+2021-11-05,2021,WCSSTUS1,Strategic Petroleum Reserve,609.396,COVID-19
+2021-11-12,2021,WCESTUS1,Commercial crude oil,433.003,COVID-19
+2021-11-12,2021,WCSSTUS1,Strategic Petroleum Reserve,606.147,COVID-19
+2021-11-19,2021,WCESTUS1,Commercial crude oil,434.02,COVID-19
+2021-11-19,2021,WCSSTUS1,Strategic Petroleum Reserve,604.505,COVID-19
+2021-11-26,2021,WCESTUS1,Commercial crude oil,433.111,COVID-19
+2021-11-26,2021,WCSSTUS1,Strategic Petroleum Reserve,602.556,COVID-19
+2021-12-03,2021,WCESTUS1,Commercial crude oil,432.87,COVID-19
+2021-12-03,2021,WCSSTUS1,Strategic Petroleum Reserve,600.867,COVID-19
+2021-12-10,2021,WCESTUS1,Commercial crude oil,428.286,COVID-19
+2021-12-10,2021,WCSSTUS1,Strategic Petroleum Reserve,598.917,COVID-19
+2021-12-17,2021,WCESTUS1,Commercial crude oil,423.571,COVID-19
+2021-12-17,2021,WCSSTUS1,Strategic Petroleum Reserve,596.381,COVID-19
+2021-12-24,2021,WCESTUS1,Commercial crude oil,419.995,COVID-19
+2021-12-24,2021,WCSSTUS1,Strategic Petroleum Reserve,595.028,COVID-19
+2021-12-31,2021,WCESTUS1,Commercial crude oil,417.851,COVID-19
+2021-12-31,2021,WCSSTUS1,Strategic Petroleum Reserve,593.682,COVID-19
+2022-01-07,2022,WCESTUS1,Commercial crude oil,413.298,COVID-19
+2022-01-07,2022,WCSSTUS1,Strategic Petroleum Reserve,593.382,COVID-19
+2022-01-14,2022,WCESTUS1,Commercial crude oil,413.813,COVID-19
+2022-01-14,2022,WCSSTUS1,Strategic Petroleum Reserve,592.034,COVID-19
+2022-01-21,2022,WCESTUS1,Commercial crude oil,416.19,COVID-19
+2022-01-21,2022,WCSSTUS1,Strategic Petroleum Reserve,590.782,COVID-19
+2022-01-28,2022,WCESTUS1,Commercial crude oil,415.143,COVID-19
+2022-01-28,2022,WCSSTUS1,Strategic Petroleum Reserve,588.912,COVID-19
+2022-02-04,2022,WCESTUS1,Commercial crude oil,410.387,COVID-19
+2022-02-04,2022,WCSSTUS1,Strategic Petroleum Reserve,587.515,COVID-19
+2022-02-11,2022,WCESTUS1,Commercial crude oil,411.508,COVID-19
+2022-02-11,2022,WCSSTUS1,Strategic Petroleum Reserve,584.828,COVID-19
+2022-02-18,2022,WCESTUS1,Commercial crude oil,416.022,COVID-19
+2022-02-18,2022,WCSSTUS1,Strategic Petroleum Reserve,582.384,COVID-19
+2022-02-25,2022,WCESTUS1,Commercial crude oil,413.425,COVID-19 and Russia-Ukraine war
+2022-02-25,2022,WCSSTUS1,Strategic Petroleum Reserve,580.02,COVID-19 and Russia-Ukraine war
+2022-03-04,2022,WCESTUS1,Commercial crude oil,411.562,COVID-19 and Russia-Ukraine war
+2022-03-04,2022,WCSSTUS1,Strategic Petroleum Reserve,577.496,COVID-19 and Russia-Ukraine war
+2022-03-11,2022,WCESTUS1,Commercial crude oil,415.907,COVID-19 and Russia-Ukraine war
+2022-03-11,2022,WCSSTUS1,Strategic Petroleum Reserve,575.513,COVID-19 and Russia-Ukraine war
+2022-03-18,2022,WCESTUS1,Commercial crude oil,413.399,COVID-19 and Russia-Ukraine war
+2022-03-18,2022,WCSSTUS1,Strategic Petroleum Reserve,571.323,COVID-19 and Russia-Ukraine war
+2022-03-25,2022,WCESTUS1,Commercial crude oil,409.95,COVID-19 and Russia-Ukraine war
+2022-03-25,2022,WCSSTUS1,Strategic Petroleum Reserve,568.322,COVID-19 and Russia-Ukraine war
+2022-04-01,2022,WCESTUS1,Commercial crude oil,412.371,COVID-19 and Russia-Ukraine war
+2022-04-01,2022,WCSSTUS1,Strategic Petroleum Reserve,564.58,COVID-19 and Russia-Ukraine war
+2022-04-08,2022,WCESTUS1,Commercial crude oil,421.753,COVID-19 and Russia-Ukraine war
+2022-04-08,2022,WCSSTUS1,Strategic Petroleum Reserve,560.681,COVID-19 and Russia-Ukraine war
+2022-04-15,2022,WCESTUS1,Commercial crude oil,413.733,COVID-19 and Russia-Ukraine war
+2022-04-15,2022,WCSSTUS1,Strategic Petroleum Reserve,555.98,COVID-19 and Russia-Ukraine war
+2022-04-22,2022,WCESTUS1,Commercial crude oil,414.424,COVID-19 and Russia-Ukraine war
+2022-04-22,2022,WCSSTUS1,Strategic Petroleum Reserve,553.07,COVID-19 and Russia-Ukraine war
+2022-04-29,2022,WCESTUS1,Commercial crude oil,415.727,COVID-19 and Russia-Ukraine war
+2022-04-29,2022,WCSSTUS1,Strategic Petroleum Reserve,549.985,COVID-19 and Russia-Ukraine war
+2022-05-06,2022,WCESTUS1,Commercial crude oil,424.214,COVID-19 and Russia-Ukraine war
+2022-05-06,2022,WCSSTUS1,Strategic Petroleum Reserve,542.994,COVID-19 and Russia-Ukraine war
+2022-05-13,2022,WCESTUS1,Commercial crude oil,420.82,COVID-19 and Russia-Ukraine war
+2022-05-13,2022,WCSSTUS1,Strategic Petroleum Reserve,537.984,COVID-19 and Russia-Ukraine war
+2022-05-20,2022,WCESTUS1,Commercial crude oil,419.801,COVID-19 and Russia-Ukraine war
+2022-05-20,2022,WCSSTUS1,Strategic Petroleum Reserve,532.013,COVID-19 and Russia-Ukraine war
+2022-05-27,2022,WCESTUS1,Commercial crude oil,414.733,COVID-19 and Russia-Ukraine war
+2022-05-27,2022,WCSSTUS1,Strategic Petroleum Reserve,526.592,COVID-19 and Russia-Ukraine war
+2022-06-03,2022,WCESTUS1,Commercial crude oil,416.758,COVID-19 and Russia-Ukraine war
+2022-06-03,2022,WCSSTUS1,Strategic Petroleum Reserve,519.323,COVID-19 and Russia-Ukraine war
+2022-06-10,2022,WCESTUS1,Commercial crude oil,418.714,COVID-19 and Russia-Ukraine war
+2022-06-10,2022,WCSSTUS1,Strategic Petroleum Reserve,511.612,COVID-19 and Russia-Ukraine war
+2022-06-17,2022,WCESTUS1,Commercial crude oil,418.328,COVID-19 and Russia-Ukraine war
+2022-06-17,2022,WCSSTUS1,Strategic Petroleum Reserve,504.818,COVID-19 and Russia-Ukraine war
+2022-06-24,2022,WCESTUS1,Commercial crude oil,415.566,COVID-19 and Russia-Ukraine war
+2022-06-24,2022,WCSSTUS1,Strategic Petroleum Reserve,497.868,COVID-19 and Russia-Ukraine war
+2022-07-01,2022,WCESTUS1,Commercial crude oil,423.8,COVID-19 and Russia-Ukraine war
+2022-07-01,2022,WCSSTUS1,Strategic Petroleum Reserve,492.028,COVID-19 and Russia-Ukraine war
+2022-07-08,2022,WCESTUS1,Commercial crude oil,427.054,COVID-19 and Russia-Ukraine war
+2022-07-08,2022,WCSSTUS1,Strategic Petroleum Reserve,485.147,COVID-19 and Russia-Ukraine war
+2022-07-15,2022,WCESTUS1,Commercial crude oil,426.609,COVID-19 and Russia-Ukraine war
+2022-07-15,2022,WCSSTUS1,Strategic Petroleum Reserve,480.149,COVID-19 and Russia-Ukraine war
+2022-07-22,2022,WCESTUS1,Commercial crude oil,422.086,COVID-19 and Russia-Ukraine war
+2022-07-22,2022,WCSSTUS1,Strategic Petroleum Reserve,474.545,COVID-19 and Russia-Ukraine war
+2022-07-29,2022,WCESTUS1,Commercial crude oil,426.553,COVID-19 and Russia-Ukraine war
+2022-07-29,2022,WCSSTUS1,Strategic Petroleum Reserve,469.855,COVID-19 and Russia-Ukraine war
+2022-08-05,2022,WCESTUS1,Commercial crude oil,432.01,COVID-19 and Russia-Ukraine war
+2022-08-05,2022,WCSSTUS1,Strategic Petroleum Reserve,464.558,COVID-19 and Russia-Ukraine war
+2022-08-12,2022,WCESTUS1,Commercial crude oil,424.954,COVID-19 and Russia-Ukraine war
+2022-08-12,2022,WCSSTUS1,Strategic Petroleum Reserve,461.156,COVID-19 and Russia-Ukraine war
+2022-08-19,2022,WCESTUS1,Commercial crude oil,421.672,COVID-19 and Russia-Ukraine war
+2022-08-19,2022,WCSSTUS1,Strategic Petroleum Reserve,453.065,COVID-19 and Russia-Ukraine war
+2022-08-26,2022,WCESTUS1,Commercial crude oil,418.346,COVID-19 and Russia-Ukraine war
+2022-08-26,2022,WCSSTUS1,Strategic Petroleum Reserve,449.998,COVID-19 and Russia-Ukraine war
+2022-09-02,2022,WCESTUS1,Commercial crude oil,427.191,COVID-19 and Russia-Ukraine war
+2022-09-02,2022,WCSSTUS1,Strategic Petroleum Reserve,442.471,COVID-19 and Russia-Ukraine war
+2022-09-09,2022,WCESTUS1,Commercial crude oil,429.633,COVID-19 and Russia-Ukraine war
+2022-09-09,2022,WCSSTUS1,Strategic Petroleum Reserve,434.057,COVID-19 and Russia-Ukraine war
+2022-09-16,2022,WCESTUS1,Commercial crude oil,430.774,COVID-19 and Russia-Ukraine war
+2022-09-16,2022,WCSSTUS1,Strategic Petroleum Reserve,427.158,COVID-19 and Russia-Ukraine war
+2022-09-23,2022,WCESTUS1,Commercial crude oil,430.559,COVID-19 and Russia-Ukraine war
+2022-09-23,2022,WCSSTUS1,Strategic Petroleum Reserve,422.583,COVID-19 and Russia-Ukraine war
+2022-09-30,2022,WCESTUS1,Commercial crude oil,429.203,COVID-19 and Russia-Ukraine war
+2022-09-30,2022,WCSSTUS1,Strategic Petroleum Reserve,416.389,COVID-19 and Russia-Ukraine war
+2022-10-07,2022,WCESTUS1,Commercial crude oil,439.082,COVID-19 and Russia-Ukraine war
+2022-10-07,2022,WCSSTUS1,Strategic Petroleum Reserve,408.699,COVID-19 and Russia-Ukraine war
+2022-10-14,2022,WCESTUS1,Commercial crude oil,437.357,COVID-19 and Russia-Ukraine war
+2022-10-14,2022,WCSSTUS1,Strategic Petroleum Reserve,405.135,COVID-19 and Russia-Ukraine war
+2022-10-21,2022,WCESTUS1,Commercial crude oil,439.945,COVID-19 and Russia-Ukraine war
+2022-10-21,2022,WCSSTUS1,Strategic Petroleum Reserve,401.718,COVID-19 and Russia-Ukraine war
+2022-10-28,2022,WCESTUS1,Commercial crude oil,436.83,COVID-19 and Russia-Ukraine war
+2022-10-28,2022,WCSSTUS1,Strategic Petroleum Reserve,399.792,COVID-19 and Russia-Ukraine war
+2022-11-04,2022,WCESTUS1,Commercial crude oil,440.755,COVID-19 and Russia-Ukraine war
+2022-11-04,2022,WCSSTUS1,Strategic Petroleum Reserve,396.219,COVID-19 and Russia-Ukraine war
+2022-11-11,2022,WCESTUS1,Commercial crude oil,435.355,COVID-19 and Russia-Ukraine war
+2022-11-11,2022,WCSSTUS1,Strategic Petroleum Reserve,392.119,COVID-19 and Russia-Ukraine war
+2022-11-18,2022,WCESTUS1,Commercial crude oil,431.665,COVID-19 and Russia-Ukraine war
+2022-11-18,2022,WCSSTUS1,Strategic Petroleum Reserve,390.518,COVID-19 and Russia-Ukraine war
+2022-11-25,2022,WCESTUS1,Commercial crude oil,419.084,COVID-19 and Russia-Ukraine war
+2022-11-25,2022,WCSSTUS1,Strategic Petroleum Reserve,389.116,COVID-19 and Russia-Ukraine war
+2022-12-02,2022,WCESTUS1,Commercial crude oil,413.898,COVID-19 and Russia-Ukraine war
+2022-12-02,2022,WCSSTUS1,Strategic Petroleum Reserve,387.019,COVID-19 and Russia-Ukraine war
+2022-12-09,2022,WCESTUS1,Commercial crude oil,424.129,COVID-19 and Russia-Ukraine war
+2022-12-09,2022,WCSSTUS1,Strategic Petroleum Reserve,382.271,COVID-19 and Russia-Ukraine war
+2022-12-16,2022,WCESTUS1,Commercial crude oil,418.234,COVID-19 and Russia-Ukraine war
+2022-12-16,2022,WCSSTUS1,Strategic Petroleum Reserve,378.624,COVID-19 and Russia-Ukraine war
+2022-12-23,2022,WCESTUS1,Commercial crude oil,418.952,COVID-19 and Russia-Ukraine war
+2022-12-23,2022,WCSSTUS1,Strategic Petroleum Reserve,375.128,COVID-19 and Russia-Ukraine war
+2022-12-30,2022,WCESTUS1,Commercial crude oil,420.646,COVID-19 and Russia-Ukraine war
+2022-12-30,2022,WCSSTUS1,Strategic Petroleum Reserve,372.38,COVID-19 and Russia-Ukraine war
+2023-01-06,2023,WCESTUS1,Commercial crude oil,439.607,COVID-19 and Russia-Ukraine war
+2023-01-06,2023,WCSSTUS1,Strategic Petroleum Reserve,371.58,COVID-19 and Russia-Ukraine war
+2023-01-13,2023,WCESTUS1,Commercial crude oil,448.015,COVID-19 and Russia-Ukraine war
+2023-01-13,2023,WCSSTUS1,Strategic Petroleum Reserve,371.579,COVID-19 and Russia-Ukraine war
+2023-01-20,2023,WCESTUS1,Commercial crude oil,448.548,COVID-19 and Russia-Ukraine war
+2023-01-20,2023,WCSSTUS1,Strategic Petroleum Reserve,371.579,COVID-19 and Russia-Ukraine war
+2023-01-27,2023,WCESTUS1,Commercial crude oil,452.688,COVID-19 and Russia-Ukraine war
+2023-01-27,2023,WCSSTUS1,Strategic Petroleum Reserve,371.579,COVID-19 and Russia-Ukraine war
+2023-02-03,2023,WCESTUS1,Commercial crude oil,455.111,COVID-19 and Russia-Ukraine war
+2023-02-03,2023,WCSSTUS1,Strategic Petroleum Reserve,371.579,COVID-19 and Russia-Ukraine war
+2023-02-10,2023,WCESTUS1,Commercial crude oil,471.394,COVID-19 and Russia-Ukraine war
+2023-02-10,2023,WCSSTUS1,Strategic Petroleum Reserve,371.579,COVID-19 and Russia-Ukraine war
+2023-02-17,2023,WCESTUS1,Commercial crude oil,479.041,COVID-19 and Russia-Ukraine war
+2023-02-17,2023,WCSSTUS1,Strategic Petroleum Reserve,371.579,COVID-19 and Russia-Ukraine war
+2023-02-24,2023,WCESTUS1,Commercial crude oil,480.207,COVID-19 and Russia-Ukraine war
+2023-02-24,2023,WCSSTUS1,Strategic Petroleum Reserve,371.579,COVID-19 and Russia-Ukraine war
+2023-03-03,2023,WCESTUS1,Commercial crude oil,478.513,COVID-19 and Russia-Ukraine war
+2023-03-03,2023,WCSSTUS1,Strategic Petroleum Reserve,371.579,COVID-19 and Russia-Ukraine war
+2023-03-10,2023,WCESTUS1,Commercial crude oil,480.063,COVID-19 and Russia-Ukraine war
+2023-03-10,2023,WCSSTUS1,Strategic Petroleum Reserve,371.579,COVID-19 and Russia-Ukraine war
+2023-03-17,2023,WCESTUS1,Commercial crude oil,481.18,COVID-19 and Russia-Ukraine war
+2023-03-17,2023,WCSSTUS1,Strategic Petroleum Reserve,371.579,COVID-19 and Russia-Ukraine war
+2023-03-24,2023,WCESTUS1,Commercial crude oil,473.691,COVID-19 and Russia-Ukraine war
+2023-03-24,2023,WCSSTUS1,Strategic Petroleum Reserve,371.579,COVID-19 and Russia-Ukraine war
+2023-03-31,2023,WCESTUS1,Commercial crude oil,469.952,COVID-19 and Russia-Ukraine war
+2023-03-31,2023,WCSSTUS1,Strategic Petroleum Reserve,371.175,COVID-19 and Russia-Ukraine war
+2023-04-07,2023,WCESTUS1,Commercial crude oil,470.549,COVID-19 and Russia-Ukraine war
+2023-04-07,2023,WCSSTUS1,Strategic Petroleum Reserve,369.575,COVID-19 and Russia-Ukraine war
+2023-04-14,2023,WCESTUS1,Commercial crude oil,465.968,COVID-19 and Russia-Ukraine war
+2023-04-14,2023,WCSSTUS1,Strategic Petroleum Reserve,367.963,COVID-19 and Russia-Ukraine war
+2023-04-21,2023,WCESTUS1,Commercial crude oil,460.914,COVID-19 and Russia-Ukraine war
+2023-04-21,2023,WCSSTUS1,Strategic Petroleum Reserve,366.942,COVID-19 and Russia-Ukraine war
+2023-04-28,2023,WCESTUS1,Commercial crude oil,459.633,COVID-19 and Russia-Ukraine war
+2023-04-28,2023,WCSSTUS1,Strategic Petroleum Reserve,364.938,COVID-19 and Russia-Ukraine war
+2023-05-05,2023,WCESTUS1,Commercial crude oil,462.584,COVID-19 and Russia-Ukraine war
+2023-05-05,2023,WCSSTUS1,Strategic Petroleum Reserve,362.014,COVID-19 and Russia-Ukraine war
+2023-05-12,2023,WCESTUS1,Commercial crude oil,467.624,Russia-Ukraine war
+2023-05-12,2023,WCSSTUS1,Strategic Petroleum Reserve,359.586,Russia-Ukraine war
+2023-05-19,2023,WCESTUS1,Commercial crude oil,455.168,Russia-Ukraine war
+2023-05-19,2023,WCSSTUS1,Strategic Petroleum Reserve,357.954,Russia-Ukraine war
+2023-05-26,2023,WCESTUS1,Commercial crude oil,459.657,Russia-Ukraine war
+2023-05-26,2023,WCSSTUS1,Strategic Petroleum Reserve,355.436,Russia-Ukraine war
+2023-06-02,2023,WCESTUS1,Commercial crude oil,459.205,Russia-Ukraine war
+2023-06-02,2023,WCSSTUS1,Strategic Petroleum Reserve,353.569,Russia-Ukraine war
+2023-06-09,2023,WCESTUS1,Commercial crude oil,467.124,Russia-Ukraine war
+2023-06-09,2023,WCSSTUS1,Strategic Petroleum Reserve,351.687,Russia-Ukraine war
+2023-06-16,2023,WCESTUS1,Commercial crude oil,463.293,Russia-Ukraine war
+2023-06-16,2023,WCSSTUS1,Strategic Petroleum Reserve,349.968,Russia-Ukraine war
+2023-06-23,2023,WCESTUS1,Commercial crude oil,453.69,Russia-Ukraine war
+2023-06-23,2023,WCSSTUS1,Strategic Petroleum Reserve,348.617,Russia-Ukraine war
+2023-06-30,2023,WCESTUS1,Commercial crude oil,452.182,Russia-Ukraine war
+2023-06-30,2023,WCSSTUS1,Strategic Petroleum Reserve,347.159,Russia-Ukraine war
+2023-07-07,2023,WCESTUS1,Commercial crude oil,458.128,Russia-Ukraine war
+2023-07-07,2023,WCSSTUS1,Strategic Petroleum Reserve,346.758,Russia-Ukraine war
+2023-07-14,2023,WCESTUS1,Commercial crude oil,457.42,Russia-Ukraine war
+2023-07-14,2023,WCSSTUS1,Strategic Petroleum Reserve,346.759,Russia-Ukraine war
+2023-07-21,2023,WCESTUS1,Commercial crude oil,456.82,Russia-Ukraine war
+2023-07-21,2023,WCSSTUS1,Strategic Petroleum Reserve,346.759,Russia-Ukraine war
+2023-07-28,2023,WCESTUS1,Commercial crude oil,439.771,Russia-Ukraine war
+2023-07-28,2023,WCSSTUS1,Strategic Petroleum Reserve,346.759,Russia-Ukraine war
+2023-08-04,2023,WCESTUS1,Commercial crude oil,445.622,Russia-Ukraine war
+2023-08-04,2023,WCSSTUS1,Strategic Petroleum Reserve,347.754,Russia-Ukraine war
+2023-08-11,2023,WCESTUS1,Commercial crude oil,439.662,Russia-Ukraine war
+2023-08-11,2023,WCSSTUS1,Strategic Petroleum Reserve,348.354,Russia-Ukraine war
+2023-08-18,2023,WCESTUS1,Commercial crude oil,433.528,Russia-Ukraine war
+2023-08-18,2023,WCSSTUS1,Strategic Petroleum Reserve,348.948,Russia-Ukraine war
+2023-08-25,2023,WCESTUS1,Commercial crude oil,422.944,Russia-Ukraine war
+2023-08-25,2023,WCSSTUS1,Strategic Petroleum Reserve,349.542,Russia-Ukraine war
+2023-09-01,2023,WCESTUS1,Commercial crude oil,416.637,Russia-Ukraine war
+2023-09-01,2023,WCSSTUS1,Strategic Petroleum Reserve,350.34,Russia-Ukraine war
+2023-09-08,2023,WCESTUS1,Commercial crude oil,420.592,Russia-Ukraine war
+2023-09-08,2023,WCSSTUS1,Strategic Petroleum Reserve,350.63,Russia-Ukraine war
+2023-09-15,2023,WCESTUS1,Commercial crude oil,418.456,Russia-Ukraine war
+2023-09-15,2023,WCSSTUS1,Strategic Petroleum Reserve,351.23,Russia-Ukraine war
+2023-09-22,2023,WCESTUS1,Commercial crude oil,416.287,Russia-Ukraine war
+2023-09-22,2023,WCSSTUS1,Strategic Petroleum Reserve,350.98,Russia-Ukraine war
+2023-09-29,2023,WCESTUS1,Commercial crude oil,414.063,Russia-Ukraine war
+2023-09-29,2023,WCSSTUS1,Strategic Petroleum Reserve,351.28,Russia-Ukraine war
+2023-10-06,2023,WCESTUS1,Commercial crude oil,424.239,Russia-Ukraine war
+2023-10-06,2023,WCSSTUS1,Strategic Petroleum Reserve,351.274,Russia-Ukraine war
+2023-10-13,2023,WCESTUS1,Commercial crude oil,419.748,Russia-Ukraine war
+2023-10-13,2023,WCSSTUS1,Strategic Petroleum Reserve,351.274,Russia-Ukraine war
+2023-10-20,2023,WCESTUS1,Commercial crude oil,421.12,Russia-Ukraine war
+2023-10-20,2023,WCSSTUS1,Strategic Petroleum Reserve,351.274,Russia-Ukraine war
+2023-10-27,2023,WCESTUS1,Commercial crude oil,421.893,Russia-Ukraine war
+2023-10-27,2023,WCSSTUS1,Strategic Petroleum Reserve,351.274,Russia-Ukraine war
+2023-11-03,2023,WCESTUS1,Commercial crude oil,435.762,Russia-Ukraine war
+2023-11-03,2023,WCSSTUS1,Strategic Petroleum Reserve,351.274,Russia-Ukraine war
+2023-11-10,2023,WCESTUS1,Commercial crude oil,439.354,Russia-Ukraine war
+2023-11-10,2023,WCSSTUS1,Strategic Petroleum Reserve,351.274,Russia-Ukraine war
+2023-11-17,2023,WCESTUS1,Commercial crude oil,448.054,Russia-Ukraine war
+2023-11-17,2023,WCSSTUS1,Strategic Petroleum Reserve,351.274,Russia-Ukraine war
+2023-11-24,2023,WCESTUS1,Commercial crude oil,449.664,Russia-Ukraine war
+2023-11-24,2023,WCSSTUS1,Strategic Petroleum Reserve,351.587,Russia-Ukraine war
+2023-12-01,2023,WCESTUS1,Commercial crude oil,445.031,Russia-Ukraine war
+2023-12-01,2023,WCSSTUS1,Strategic Petroleum Reserve,351.917,Russia-Ukraine war
+2023-12-08,2023,WCESTUS1,Commercial crude oil,440.773,Russia-Ukraine war
+2023-12-08,2023,WCSSTUS1,Strategic Petroleum Reserve,351.911,Russia-Ukraine war
+2023-12-15,2023,WCESTUS1,Commercial crude oil,443.682,Russia-Ukraine war
+2023-12-15,2023,WCSSTUS1,Strategic Petroleum Reserve,352.54,Russia-Ukraine war
+2023-12-22,2023,WCESTUS1,Commercial crude oil,436.568,Russia-Ukraine war
+2023-12-22,2023,WCSSTUS1,Strategic Petroleum Reserve,353.333,Russia-Ukraine war
+2023-12-29,2023,WCESTUS1,Commercial crude oil,431.065,Russia-Ukraine war
+2023-12-29,2023,WCSSTUS1,Strategic Petroleum Reserve,354.388,Russia-Ukraine war
+2024-01-05,2024,WCESTUS1,Commercial crude oil,432.403,Russia-Ukraine war
+2024-01-05,2024,WCSSTUS1,Strategic Petroleum Reserve,354.994,Russia-Ukraine war
+2024-01-12,2024,WCESTUS1,Commercial crude oil,429.911,Russia-Ukraine war
+2024-01-12,2024,WCSSTUS1,Strategic Petroleum Reserve,355.59,Russia-Ukraine war
+2024-01-19,2024,WCESTUS1,Commercial crude oil,420.678,Russia-Ukraine war
+2024-01-19,2024,WCSSTUS1,Strategic Petroleum Reserve,356.51,Russia-Ukraine war
+2024-01-26,2024,WCESTUS1,Commercial crude oil,421.912,Russia-Ukraine war
+2024-01-26,2024,WCSSTUS1,Strategic Petroleum Reserve,357.402,Russia-Ukraine war
+2024-02-02,2024,WCESTUS1,Commercial crude oil,427.432,Russia-Ukraine war
+2024-02-02,2024,WCSSTUS1,Strategic Petroleum Reserve,358.017,Russia-Ukraine war
+2024-02-09,2024,WCESTUS1,Commercial crude oil,439.45,Russia-Ukraine war
+2024-02-09,2024,WCSSTUS1,Strategic Petroleum Reserve,358.763,Russia-Ukraine war
+2024-02-16,2024,WCESTUS1,Commercial crude oil,442.964,Russia-Ukraine war
+2024-02-16,2024,WCSSTUS1,Strategic Petroleum Reserve,359.511,Russia-Ukraine war
+2024-02-23,2024,WCESTUS1,Commercial crude oil,447.163,Russia-Ukraine war
+2024-02-23,2024,WCSSTUS1,Strategic Petroleum Reserve,360.254,Russia-Ukraine war
+2024-03-01,2024,WCESTUS1,Commercial crude oil,448.53,Russia-Ukraine war
+2024-03-01,2024,WCSSTUS1,Strategic Petroleum Reserve,360.96,Russia-Ukraine war
+2024-03-08,2024,WCESTUS1,Commercial crude oil,446.994,Russia-Ukraine war
+2024-03-08,2024,WCSSTUS1,Strategic Petroleum Reserve,361.556,Russia-Ukraine war
+2024-03-15,2024,WCESTUS1,Commercial crude oil,445.042,Russia-Ukraine war
+2024-03-15,2024,WCSSTUS1,Strategic Petroleum Reserve,362.306,Russia-Ukraine war
+2024-03-22,2024,WCESTUS1,Commercial crude oil,448.207,Russia-Ukraine war
+2024-03-22,2024,WCSSTUS1,Strategic Petroleum Reserve,363.05,Russia-Ukraine war
+2024-03-29,2024,WCESTUS1,Commercial crude oil,451.417,Russia-Ukraine war
+2024-03-29,2024,WCSSTUS1,Strategic Petroleum Reserve,363.641,Russia-Ukraine war
+2024-04-05,2024,WCESTUS1,Commercial crude oil,457.258,Russia-Ukraine war
+2024-04-05,2024,WCSSTUS1,Strategic Petroleum Reserve,364.236,Russia-Ukraine war
+2024-04-12,2024,WCESTUS1,Commercial crude oil,459.993,Russia-Ukraine war
+2024-04-12,2024,WCSSTUS1,Strategic Petroleum Reserve,364.884,Russia-Ukraine war
+2024-04-19,2024,WCESTUS1,Commercial crude oil,453.625,Russia-Ukraine war
+2024-04-19,2024,WCSSTUS1,Strategic Petroleum Reserve,365.677,Russia-Ukraine war
+2024-04-26,2024,WCESTUS1,Commercial crude oil,460.89,Russia-Ukraine war
+2024-04-26,2024,WCSSTUS1,Strategic Petroleum Reserve,366.271,Russia-Ukraine war
+2024-05-03,2024,WCESTUS1,Commercial crude oil,459.528,Russia-Ukraine war
+2024-05-03,2024,WCSSTUS1,Strategic Petroleum Reserve,367.218,Russia-Ukraine war
+2024-05-10,2024,WCESTUS1,Commercial crude oil,457.02,Russia-Ukraine war
+2024-05-10,2024,WCSSTUS1,Strategic Petroleum Reserve,367.811,Russia-Ukraine war
+2024-05-17,2024,WCESTUS1,Commercial crude oil,458.845,Russia-Ukraine war
+2024-05-17,2024,WCSSTUS1,Strategic Petroleum Reserve,368.804,Russia-Ukraine war
+2024-05-24,2024,WCESTUS1,Commercial crude oil,454.689,Russia-Ukraine war
+2024-05-24,2024,WCSSTUS1,Strategic Petroleum Reserve,369.289,Russia-Ukraine war
+2024-05-31,2024,WCESTUS1,Commercial crude oil,455.922,Russia-Ukraine war
+2024-05-31,2024,WCSSTUS1,Strategic Petroleum Reserve,370.187,Russia-Ukraine war
+2024-06-07,2024,WCESTUS1,Commercial crude oil,459.652,Russia-Ukraine war
+2024-06-07,2024,WCSSTUS1,Strategic Petroleum Reserve,370.526,Russia-Ukraine war
+2024-06-14,2024,WCESTUS1,Commercial crude oil,457.105,Russia-Ukraine war
+2024-06-14,2024,WCSSTUS1,Strategic Petroleum Reserve,370.912,Russia-Ukraine war
+2024-06-21,2024,WCESTUS1,Commercial crude oil,460.696,Russia-Ukraine war
+2024-06-21,2024,WCSSTUS1,Strategic Petroleum Reserve,372.197,Russia-Ukraine war
+2024-06-28,2024,WCESTUS1,Commercial crude oil,448.539,Russia-Ukraine war
+2024-06-28,2024,WCSSTUS1,Strategic Petroleum Reserve,372.595,Russia-Ukraine war
+2024-07-05,2024,WCESTUS1,Commercial crude oil,445.096,Russia-Ukraine war
+2024-07-05,2024,WCSSTUS1,Strategic Petroleum Reserve,373.072,Russia-Ukraine war
+2024-07-12,2024,WCESTUS1,Commercial crude oil,440.226,Russia-Ukraine war
+2024-07-12,2024,WCSSTUS1,Strategic Petroleum Reserve,373.722,Russia-Ukraine war
+2024-07-19,2024,WCESTUS1,Commercial crude oil,436.485,Russia-Ukraine war
+2024-07-19,2024,WCSSTUS1,Strategic Petroleum Reserve,374.412,Russia-Ukraine war
+2024-07-26,2024,WCESTUS1,Commercial crude oil,433.049,Russia-Ukraine war
+2024-07-26,2024,WCSSTUS1,Strategic Petroleum Reserve,375.097,Russia-Ukraine war
+2024-08-02,2024,WCESTUS1,Commercial crude oil,429.321,Russia-Ukraine war
+2024-08-02,2024,WCSSTUS1,Strategic Petroleum Reserve,375.833,Russia-Ukraine war
+2024-08-09,2024,WCESTUS1,Commercial crude oil,430.678,Russia-Ukraine war
+2024-08-09,2024,WCSSTUS1,Strategic Petroleum Reserve,376.527,Russia-Ukraine war
+2024-08-16,2024,WCESTUS1,Commercial crude oil,426.029,Russia-Ukraine war
+2024-08-16,2024,WCSSTUS1,Strategic Petroleum Reserve,377.163,Russia-Ukraine war
+2024-08-23,2024,WCESTUS1,Commercial crude oil,425.183,Russia-Ukraine war
+2024-08-23,2024,WCSSTUS1,Strategic Petroleum Reserve,377.908,Russia-Ukraine war
+2024-08-30,2024,WCESTUS1,Commercial crude oil,418.31,Russia-Ukraine war
+2024-08-30,2024,WCSSTUS1,Strategic Petroleum Reserve,379.672,Russia-Ukraine war
+2024-09-06,2024,WCESTUS1,Commercial crude oil,419.143,Russia-Ukraine war
+2024-09-06,2024,WCSSTUS1,Strategic Petroleum Reserve,379.951,Russia-Ukraine war
+2024-09-13,2024,WCESTUS1,Commercial crude oil,417.513,Russia-Ukraine war
+2024-09-13,2024,WCSSTUS1,Strategic Petroleum Reserve,380.606,Russia-Ukraine war
+2024-09-20,2024,WCESTUS1,Commercial crude oil,413.042,Russia-Ukraine war
+2024-09-20,2024,WCSSTUS1,Strategic Petroleum Reserve,381.893,Russia-Ukraine war
+2024-09-27,2024,WCESTUS1,Commercial crude oil,416.931,Russia-Ukraine war
+2024-09-27,2024,WCSSTUS1,Strategic Petroleum Reserve,382.553,Russia-Ukraine war
+2024-10-04,2024,WCESTUS1,Commercial crude oil,422.741,Russia-Ukraine war
+2024-10-04,2024,WCSSTUS1,Strategic Petroleum Reserve,382.93,Russia-Ukraine war
+2024-10-11,2024,WCESTUS1,Commercial crude oil,420.55,Russia-Ukraine war
+2024-10-11,2024,WCSSTUS1,Strategic Petroleum Reserve,383.882,Russia-Ukraine war
+2024-10-18,2024,WCESTUS1,Commercial crude oil,426.024,Russia-Ukraine war
+2024-10-18,2024,WCSSTUS1,Strategic Petroleum Reserve,384.642,Russia-Ukraine war
+2024-10-25,2024,WCESTUS1,Commercial crude oil,425.509,Russia-Ukraine war
+2024-10-25,2024,WCSSTUS1,Strategic Petroleum Reserve,385.831,Russia-Ukraine war
+2024-11-01,2024,WCESTUS1,Commercial crude oil,427.658,Russia-Ukraine war
+2024-11-01,2024,WCSSTUS1,Strategic Petroleum Reserve,387.223,Russia-Ukraine war
+2024-11-08,2024,WCESTUS1,Commercial crude oil,429.747,Russia-Ukraine war
+2024-11-08,2024,WCSSTUS1,Strategic Petroleum Reserve,387.79,Russia-Ukraine war
+2024-11-15,2024,WCESTUS1,Commercial crude oil,430.292,Russia-Ukraine war
+2024-11-15,2024,WCSSTUS1,Strategic Petroleum Reserve,389.19,Russia-Ukraine war
+2024-11-22,2024,WCESTUS1,Commercial crude oil,428.448,Russia-Ukraine war
+2024-11-22,2024,WCSSTUS1,Strategic Petroleum Reserve,390.362,Russia-Ukraine war
+2024-11-29,2024,WCESTUS1,Commercial crude oil,423.375,Russia-Ukraine war
+2024-11-29,2024,WCSSTUS1,Strategic Petroleum Reserve,391.807,Russia-Ukraine war
+2024-12-06,2024,WCESTUS1,Commercial crude oil,421.95,Russia-Ukraine war
+2024-12-06,2024,WCSSTUS1,Strategic Petroleum Reserve,392.531,Russia-Ukraine war
+2024-12-13,2024,WCESTUS1,Commercial crude oil,421.016,Russia-Ukraine war
+2024-12-13,2024,WCSSTUS1,Strategic Petroleum Reserve,393.05,Russia-Ukraine war
+2024-12-20,2024,WCESTUS1,Commercial crude oil,416.779,Russia-Ukraine war
+2024-12-20,2024,WCSSTUS1,Strategic Petroleum Reserve,393.31,Russia-Ukraine war
+2024-12-27,2024,WCESTUS1,Commercial crude oil,415.601,Russia-Ukraine war
+2024-12-27,2024,WCSSTUS1,Strategic Petroleum Reserve,393.57,Russia-Ukraine war
+2025-01-03,2025,WCESTUS1,Commercial crude oil,414.642,Russia-Ukraine war
+2025-01-03,2025,WCSSTUS1,Strategic Petroleum Reserve,393.817,Russia-Ukraine war
+2025-01-10,2025,WCESTUS1,Commercial crude oil,412.68,Russia-Ukraine war
+2025-01-10,2025,WCSSTUS1,Strategic Petroleum Reserve,394.317,Russia-Ukraine war
+2025-01-17,2025,WCESTUS1,Commercial crude oil,411.663,Russia-Ukraine war
+2025-01-17,2025,WCSSTUS1,Strategic Petroleum Reserve,394.566,Russia-Ukraine war
+2025-01-24,2025,WCESTUS1,Commercial crude oil,415.126,Russia-Ukraine war
+2025-01-24,2025,WCSSTUS1,Strategic Petroleum Reserve,394.814,Russia-Ukraine war
+2025-01-31,2025,WCESTUS1,Commercial crude oil,423.79,Russia-Ukraine war
+2025-01-31,2025,WCSSTUS1,Strategic Petroleum Reserve,395.064,Russia-Ukraine war
+2025-02-07,2025,WCESTUS1,Commercial crude oil,427.86,Russia-Ukraine war
+2025-02-07,2025,WCSSTUS1,Strategic Petroleum Reserve,395.313,Russia-Ukraine war
+2025-02-14,2025,WCESTUS1,Commercial crude oil,432.493,Russia-Ukraine war
+2025-02-14,2025,WCSSTUS1,Strategic Petroleum Reserve,395.313,Russia-Ukraine war
+2025-02-21,2025,WCESTUS1,Commercial crude oil,430.161,Russia-Ukraine war
+2025-02-21,2025,WCSSTUS1,Strategic Petroleum Reserve,395.313,Russia-Ukraine war
+2025-02-28,2025,WCESTUS1,Commercial crude oil,433.775,Russia-Ukraine war
+2025-02-28,2025,WCSSTUS1,Strategic Petroleum Reserve,395.313,Russia-Ukraine war
+2025-03-07,2025,WCESTUS1,Commercial crude oil,435.223,Russia-Ukraine war
+2025-03-07,2025,WCSSTUS1,Strategic Petroleum Reserve,395.588,Russia-Ukraine war
+2025-03-14,2025,WCESTUS1,Commercial crude oil,436.968,Russia-Ukraine war
+2025-03-14,2025,WCSSTUS1,Strategic Petroleum Reserve,395.863,Russia-Ukraine war
+2025-03-21,2025,WCESTUS1,Commercial crude oil,433.627,Russia-Ukraine war
+2025-03-21,2025,WCSSTUS1,Strategic Petroleum Reserve,396.149,Russia-Ukraine war
+2025-03-28,2025,WCESTUS1,Commercial crude oil,439.792,Russia-Ukraine war
+2025-03-28,2025,WCSSTUS1,Strategic Petroleum Reserve,396.434,Russia-Ukraine war
+2025-04-04,2025,WCESTUS1,Commercial crude oil,442.345,Russia-Ukraine war
+2025-04-04,2025,WCSSTUS1,Strategic Petroleum Reserve,396.71,Russia-Ukraine war
+2025-04-11,2025,WCESTUS1,Commercial crude oil,442.86,Russia-Ukraine war
+2025-04-11,2025,WCSSTUS1,Strategic Petroleum Reserve,397.009,Russia-Ukraine war
+2025-04-18,2025,WCESTUS1,Commercial crude oil,443.104,Russia-Ukraine war
+2025-04-18,2025,WCSSTUS1,Strategic Petroleum Reserve,397.477,Russia-Ukraine war
+2025-04-25,2025,WCESTUS1,Commercial crude oil,440.408,Russia-Ukraine war
+2025-04-25,2025,WCSSTUS1,Strategic Petroleum Reserve,398.542,Russia-Ukraine war
+2025-05-02,2025,WCESTUS1,Commercial crude oil,438.376,Russia-Ukraine war
+2025-05-02,2025,WCSSTUS1,Strategic Petroleum Reserve,399.122,Russia-Ukraine war
+2025-05-09,2025,WCESTUS1,Commercial crude oil,441.83,Russia-Ukraine war
+2025-05-09,2025,WCSSTUS1,Strategic Petroleum Reserve,399.65,Russia-Ukraine war
+2025-05-16,2025,WCESTUS1,Commercial crude oil,443.158,Russia-Ukraine war
+2025-05-16,2025,WCSSTUS1,Strategic Petroleum Reserve,400.493,Russia-Ukraine war
+2025-05-23,2025,WCESTUS1,Commercial crude oil,440.363,Russia-Ukraine war
+2025-05-23,2025,WCSSTUS1,Strategic Petroleum Reserve,401.313,Russia-Ukraine war
+2025-05-30,2025,WCESTUS1,Commercial crude oil,436.059,Russia-Ukraine war
+2025-05-30,2025,WCSSTUS1,Strategic Petroleum Reserve,401.822,Russia-Ukraine war
+2025-06-06,2025,WCESTUS1,Commercial crude oil,432.415,Russia-Ukraine war
+2025-06-06,2025,WCSSTUS1,Strategic Petroleum Reserve,402.059,Russia-Ukraine war
+2025-06-13,2025,WCESTUS1,Commercial crude oil,420.942,Russia-Ukraine war
+2025-06-13,2025,WCSSTUS1,Strategic Petroleum Reserve,402.289,Russia-Ukraine war
+2025-06-20,2025,WCESTUS1,Commercial crude oil,415.106,Russia-Ukraine war
+2025-06-20,2025,WCSSTUS1,Strategic Petroleum Reserve,402.526,Russia-Ukraine war
+2025-06-27,2025,WCESTUS1,Commercial crude oil,418.951,Russia-Ukraine war
+2025-06-27,2025,WCSSTUS1,Strategic Petroleum Reserve,402.765,Russia-Ukraine war
+2025-07-04,2025,WCESTUS1,Commercial crude oil,426.021,Russia-Ukraine war
+2025-07-04,2025,WCSSTUS1,Strategic Petroleum Reserve,403.003,Russia-Ukraine war
+2025-07-11,2025,WCESTUS1,Commercial crude oil,422.162,Russia-Ukraine war
+2025-07-11,2025,WCSSTUS1,Strategic Petroleum Reserve,402.703,Russia-Ukraine war
+2025-07-18,2025,WCESTUS1,Commercial crude oil,418.993,Russia-Ukraine war
+2025-07-18,2025,WCSSTUS1,Strategic Petroleum Reserve,402.503,Russia-Ukraine war
+2025-07-25,2025,WCESTUS1,Commercial crude oil,426.691,Russia-Ukraine war
+2025-07-25,2025,WCSSTUS1,Strategic Petroleum Reserve,402.741,Russia-Ukraine war
+2025-08-01,2025,WCESTUS1,Commercial crude oil,423.662,Russia-Ukraine war
+2025-08-01,2025,WCSSTUS1,Strategic Petroleum Reserve,402.976,Russia-Ukraine war
+2025-08-08,2025,WCESTUS1,Commercial crude oil,426.698,Russia-Ukraine war
+2025-08-08,2025,WCSSTUS1,Strategic Petroleum Reserve,403.202,Russia-Ukraine war
+2025-08-15,2025,WCESTUS1,Commercial crude oil,420.684,Russia-Ukraine war
+2025-08-15,2025,WCSSTUS1,Strategic Petroleum Reserve,403.425,Russia-Ukraine war
+2025-08-22,2025,WCESTUS1,Commercial crude oil,418.292,Russia-Ukraine war
+2025-08-22,2025,WCSSTUS1,Strategic Petroleum Reserve,404.201,Russia-Ukraine war
+2025-08-29,2025,WCESTUS1,Commercial crude oil,420.707,Russia-Ukraine war
+2025-08-29,2025,WCSSTUS1,Strategic Petroleum Reserve,404.71,Russia-Ukraine war
+2025-09-05,2025,WCESTUS1,Commercial crude oil,424.646,Russia-Ukraine war
+2025-09-05,2025,WCSSTUS1,Strategic Petroleum Reserve,405.224,Russia-Ukraine war
+2025-09-12,2025,WCESTUS1,Commercial crude oil,415.361,Russia-Ukraine war
+2025-09-12,2025,WCSSTUS1,Strategic Petroleum Reserve,405.728,Russia-Ukraine war
+2025-09-19,2025,WCESTUS1,Commercial crude oil,414.754,Russia-Ukraine war
+2025-09-19,2025,WCSSTUS1,Strategic Petroleum Reserve,405.958,Russia-Ukraine war
+2025-09-26,2025,WCESTUS1,Commercial crude oil,416.546,Russia-Ukraine war
+2025-09-26,2025,WCSSTUS1,Strategic Petroleum Reserve,406.7,Russia-Ukraine war
+2025-10-03,2025,WCESTUS1,Commercial crude oil,420.261,Russia-Ukraine war
+2025-10-03,2025,WCSSTUS1,Strategic Petroleum Reserve,406.985,Russia-Ukraine war
+2025-10-10,2025,WCESTUS1,Commercial crude oil,423.785,Russia-Ukraine war
+2025-10-10,2025,WCSSTUS1,Strategic Petroleum Reserve,407.745,Russia-Ukraine war
+2025-10-17,2025,WCESTUS1,Commercial crude oil,422.824,Russia-Ukraine war
+2025-10-17,2025,WCSSTUS1,Strategic Petroleum Reserve,408.564,Russia-Ukraine war
+2025-10-24,2025,WCESTUS1,Commercial crude oil,415.966,Russia-Ukraine war
+2025-10-24,2025,WCSSTUS1,Strategic Petroleum Reserve,409.097,Russia-Ukraine war
+2025-10-31,2025,WCESTUS1,Commercial crude oil,421.168,Russia-Ukraine war
+2025-10-31,2025,WCSSTUS1,Strategic Petroleum Reserve,409.595,Russia-Ukraine war
+2025-11-07,2025,WCESTUS1,Commercial crude oil,427.581,Russia-Ukraine war
+2025-11-07,2025,WCSSTUS1,Strategic Petroleum Reserve,410.393,Russia-Ukraine war
+2025-11-14,2025,WCESTUS1,Commercial crude oil,424.155,Russia-Ukraine war
+2025-11-14,2025,WCSSTUS1,Strategic Petroleum Reserve,410.926,Russia-Ukraine war
+2025-11-21,2025,WCESTUS1,Commercial crude oil,426.929,Russia-Ukraine war
+2025-11-21,2025,WCSSTUS1,Strategic Petroleum Reserve,411.424,Russia-Ukraine war
+2025-11-28,2025,WCESTUS1,Commercial crude oil,427.503,Russia-Ukraine war
+2025-11-28,2025,WCSSTUS1,Strategic Petroleum Reserve,411.674,Russia-Ukraine war
+2025-12-05,2025,WCESTUS1,Commercial crude oil,425.691,Russia-Ukraine war
+2025-12-05,2025,WCSSTUS1,Strategic Petroleum Reserve,411.922,Russia-Ukraine war
+2025-12-12,2025,WCESTUS1,Commercial crude oil,424.417,Russia-Ukraine war
+2025-12-12,2025,WCSSTUS1,Strategic Petroleum Reserve,412.171,Russia-Ukraine war
+2025-12-19,2025,WCESTUS1,Commercial crude oil,424.822,Russia-Ukraine war
+2025-12-19,2025,WCSSTUS1,Strategic Petroleum Reserve,412.971,Russia-Ukraine war
+2025-12-26,2025,WCESTUS1,Commercial crude oil,422.888,Russia-Ukraine war
+2025-12-26,2025,WCSSTUS1,Strategic Petroleum Reserve,413.219,Russia-Ukraine war
+2026-01-02,2026,WCESTUS1,Commercial crude oil,419.056,Russia-Ukraine war
+2026-01-02,2026,WCSSTUS1,Strategic Petroleum Reserve,413.464,Russia-Ukraine war
+2026-01-09,2026,WCESTUS1,Commercial crude oil,422.447,Russia-Ukraine war
+2026-01-09,2026,WCSSTUS1,Strategic Petroleum Reserve,413.678,Russia-Ukraine war
+2026-01-16,2026,WCESTUS1,Commercial crude oil,426.049,Russia-Ukraine war
+2026-01-16,2026,WCSSTUS1,Strategic Petroleum Reserve,414.484,Russia-Ukraine war
+2026-01-23,2026,WCESTUS1,Commercial crude oil,423.754,Russia-Ukraine war
+2026-01-23,2026,WCSSTUS1,Strategic Petroleum Reserve,414.999,Russia-Ukraine war
+2026-01-30,2026,WCESTUS1,Commercial crude oil,420.299,Russia-Ukraine war
+2026-01-30,2026,WCSSTUS1,Strategic Petroleum Reserve,415.213,Russia-Ukraine war
+2026-02-06,2026,WCESTUS1,Commercial crude oil,428.829,Russia-Ukraine war
+2026-02-06,2026,WCSSTUS1,Strategic Petroleum Reserve,415.212,Russia-Ukraine war
+2026-02-13,2026,WCESTUS1,Commercial crude oil,419.815,Russia-Ukraine war
+2026-02-13,2026,WCSSTUS1,Strategic Petroleum Reserve,415.441,Russia-Ukraine war
+2026-02-20,2026,WCESTUS1,Commercial crude oil,435.804,Russia-Ukraine war
+2026-02-20,2026,WCSSTUS1,Strategic Petroleum Reserve,415.441,Russia-Ukraine war
+2026-02-27,2026,WCESTUS1,Commercial crude oil,439.279,Russia-Ukraine war
+2026-02-27,2026,WCSSTUS1,Strategic Petroleum Reserve,415.441,Russia-Ukraine war
+2026-03-06,2026,WCESTUS1,Commercial crude oil,443.103,Russia-Ukraine war and US-Iran conflict
+2026-03-06,2026,WCSSTUS1,Strategic Petroleum Reserve,415.442,Russia-Ukraine war and US-Iran conflict
+2026-03-13,2026,WCESTUS1,Commercial crude oil,449.259,Russia-Ukraine war and US-Iran conflict
+2026-03-13,2026,WCSSTUS1,Strategic Petroleum Reserve,415.442,Russia-Ukraine war and US-Iran conflict
+2026-03-20,2026,WCESTUS1,Commercial crude oil,456.185,Russia-Ukraine war and US-Iran conflict
+2026-03-20,2026,WCSSTUS1,Strategic Petroleum Reserve,415.442,Russia-Ukraine war and US-Iran conflict
+2026-03-27,2026,WCESTUS1,Commercial crude oil,461.636,Russia-Ukraine war and US-Iran conflict
+2026-03-27,2026,WCSSTUS1,Strategic Petroleum Reserve,415.064,Russia-Ukraine war and US-Iran conflict
+2026-04-03,2026,WCESTUS1,Commercial crude oil,464.717,Russia-Ukraine war and US-Iran conflict
+2026-04-03,2026,WCSSTUS1,Strategic Petroleum Reserve,413.325,Russia-Ukraine war and US-Iran conflict
+2026-04-10,2026,WCESTUS1,Commercial crude oil,463.804,Russia-Ukraine war and US-Iran conflict
+2026-04-10,2026,WCSSTUS1,Strategic Petroleum Reserve,409.181,Russia-Ukraine war and US-Iran conflict
+2026-04-17,2026,WCESTUS1,Commercial crude oil,465.729,Russia-Ukraine war and US-Iran conflict
+2026-04-17,2026,WCSSTUS1,Strategic Petroleum Reserve,405.045,Russia-Ukraine war and US-Iran conflict
+2026-04-24,2026,WCESTUS1,Commercial crude oil,459.495,Russia-Ukraine war and US-Iran conflict
+2026-04-24,2026,WCSSTUS1,Strategic Petroleum Reserve,397.924,Russia-Ukraine war and US-Iran conflict
+2026-05-01,2026,WCESTUS1,Commercial crude oil,457.182,Russia-Ukraine war and US-Iran conflict
+2026-05-01,2026,WCSSTUS1,Strategic Petroleum Reserve,392.7,Russia-Ukraine war and US-Iran conflict
+2026-05-08,2026,WCESTUS1,Commercial crude oil,452.876,Russia-Ukraine war and US-Iran conflict
+2026-05-08,2026,WCSSTUS1,Strategic Petroleum Reserve,384.095,Russia-Ukraine war and US-Iran conflict
+2026-05-15,2026,WCESTUS1,Commercial crude oil,445.013,Russia-Ukraine war and US-Iran conflict
+2026-05-15,2026,WCSSTUS1,Strategic Petroleum Reserve,374.175,Russia-Ukraine war and US-Iran conflict
+2026-05-22,2026,WCESTUS1,Commercial crude oil,441.686,Russia-Ukraine war and US-Iran conflict
+2026-05-22,2026,WCSSTUS1,Strategic Petroleum Reserve,365.112,Russia-Ukraine war and US-Iran conflict
+2026-05-29,2026,WCESTUS1,Commercial crude oil,433.712,Russia-Ukraine war and US-Iran conflict
+2026-05-29,2026,WCSSTUS1,Strategic Petroleum Reserve,357.119,Russia-Ukraine war and US-Iran conflict
+2026-06-05,2026,WCESTUS1,Commercial crude oil,426.485,Russia-Ukraine war and US-Iran conflict
+2026-06-05,2026,WCSSTUS1,Strategic Petroleum Reserve,349.192,Russia-Ukraine war and US-Iran conflict
+2026-06-12,2026,WCESTUS1,Commercial crude oil,418.222,Russia-Ukraine war and US-Iran conflict
+2026-06-12,2026,WCSSTUS1,Strategic Petroleum Reserve,340.251,Russia-Ukraine war and US-Iran conflict
+2026-06-19,2026,WCESTUS1,Commercial crude oil,412.134,Russia-Ukraine war and US-Iran conflict
+2026-06-19,2026,WCSSTUS1,Strategic Petroleum Reserve,331.191,Russia-Ukraine war and US-Iran conflict
+2026-06-26,2026,WCESTUS1,Commercial crude oil,408.359,Russia-Ukraine war and US-Iran conflict
+2026-06-26,2026,WCSSTUS1,Strategic Petroleum Reserve,325.655,Russia-Ukraine war and US-Iran conflict
+2026-07-03,2026,WCESTUS1,Commercial crude oil,411.357,Russia-Ukraine war and US-Iran conflict
+2026-07-03,2026,WCSSTUS1,Strategic Petroleum Reserve,319.489,Russia-Ukraine war and US-Iran conflict
+2026-07-10,2026,WCESTUS1,Commercial crude oil,409.665,Russia-Ukraine war and US-Iran conflict
+2026-07-10,2026,WCSSTUS1,Strategic Petroleum Reserve,316.504,Russia-Ukraine war and US-Iran conflict
+2026-07-17,2026,WCESTUS1,Commercial crude oil,411.675,Russia-Ukraine war and US-Iran conflict
+2026-07-17,2026,WCSSTUS1,Strategic Petroleum Reserve,311.447,Russia-Ukraine war and US-Iran conflict
+2026-07-24,2026,WCESTUS1,Commercial crude oil,404.508,Russia-Ukraine war and US-Iran conflict
+2026-07-24,2026,WCSSTUS1,Strategic Petroleum Reserve,307.65,Russia-Ukraine war and US-Iran conflict
+2026-07-31,2026,WCESTUS1,Commercial crude oil,406.987,Russia-Ukraine war and US-Iran conflict
+2026-07-31,2026,WCSSTUS1,Strategic Petroleum Reserve,304.809,Russia-Ukraine war and US-Iran conflict
+2026-08-07,2026,WCESTUS1,Commercial crude oil,424.41,Russia-Ukraine war and US-Iran conflict
+2026-08-07,2026,WCSSTUS1,Strategic Petroleum Reserve,298.694,Russia-Ukraine war and US-Iran conflict
+2026-08-14,2026,WCESTUS1,Commercial crude oil,428.815,Russia-Ukraine war and US-Iran conflict
+2026-08-14,2026,WCSSTUS1,Strategic Petroleum Reserve,293.426,Russia-Ukraine war and US-Iran conflict
+2026-08-21,2026,WCESTUS1,Commercial crude oil,428.91,Russia-Ukraine war and US-Iran conflict
+2026-08-21,2026,WCSSTUS1,Strategic Petroleum Reserve,289.726,Russia-Ukraine war and US-Iran conflict
+2026-08-28,2026,WCESTUS1,Commercial crude oil,424.46,Russia-Ukraine war and US-Iran conflict
+2026-08-28,2026,WCSSTUS1,Strategic Petroleum Reserve,286.604,Russia-Ukraine war and US-Iran conflict
+2026-09-04,2026,WCESTUS1,Commercial crude oil,424.069,Russia-Ukraine war and US-Iran conflict
+2026-09-04,2026,WCSSTUS1,Strategic Petroleum Reserve,285.36,Russia-Ukraine war and US-Iran conflict
+2026-09-11,2026,WCESTUS1,Commercial crude oil,423.429,Russia-Ukraine war and US-Iran conflict
+2026-09-11,2026,WCSSTUS1,Strategic Petroleum Reserve,284.957,Russia-Ukraine war and US-Iran conflict
+2026-09-18,2026,WCESTUS1,Commercial crude oil,426.398,Russia-Ukraine war and US-Iran conflict
+2026-09-18,2026,WCSSTUS1,Strategic Petroleum Reserve,284.552,Russia-Ukraine war and US-Iran conflict
+2026-09-25,2026,WCESTUS1,Commercial crude oil,427.32,Russia-Ukraine war and US-Iran conflict
+2026-09-25,2026,WCSSTUS1,Strategic Petroleum Reserve,283.767,Russia-Ukraine war and US-Iran conflict

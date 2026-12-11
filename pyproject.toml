@@ -1,0 +1,14 @@
+[project]
+name = "a2-data-dashboards"
+version = "1.0.0"
+description = "Three Streamlit dashboards (energy transition and digital growth, United States oil inventories, military drones) as one multipage app"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+  "numpy==2.4.6",
+  "pandas==3.0.5",
+  "plotly==7.1.0",
+  "streamlit==1.63.0"
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
